@@ -42,7 +42,7 @@ return {data,calc:(id,c)=>{calcs[id]=c;},draw:(n,fn)=>{draws.push([n,fn]);},para
 .cp-filters label{display:flex;flex-direction:column;gap:2px;font-size:var(--cds-font-size-caption);color:var(--color-fg-muted)}
 .cp-btn{font:inherit;cursor:pointer;padding:5px 12px;border-radius:var(--cds-radius);border:1px solid var(--color-border-line);background:var(--color-panel);color:var(--color-fg)}
 </style>
-<nav class="cp-tabs" role="tablist"><button type="button" class="cp-tab" data-tab="overview" aria-selected="true">Overview</button><button type="button" class="cp-tab" data-tab="states" aria-selected="false">By state</button></nav>
+<nav class="cp-tabs" role="tablist"><button type="button" class="cp-tab" data-tab="overview" aria-selected="true">Overview</button><button type="button" class="cp-tab" data-tab="states" aria-selected="false">By state</button><button type="button" class="cp-tab" data-tab="raw" aria-selected="false">Raw data</button></nav>
 <div class="cp-page" id="overview" data-page="overview">
 <section class="cp-grid" id="tiles">
 <div class="cp-card" id="t-acc">Paying accounts<span class="cp-num" data-draw="m" data-key="paying_accounts" data-source="latest">—</span><span class="cp-sub" data-draw="d" data-key="d_acc">—</span></div>
@@ -81,6 +81,12 @@ return {data,calc:(id,c)=>{calcs[id]=c;},draw:(n,fn)=>{draws.push([n,fn]);},para
 <section id="trend"><h2>Filings per month, by state</h2><div class="cp-two" data-draw="trend" data-source="trend"></div></section>
 <section class="cp-two"><div class="cp-card" id="s-type"><h2>Filings by case type</h2><div class="cp-chart" data-draw="types" data-source="bytype"></div></div><div class="cp-card" id="s-court"><h2>Filings by court or county</h2><div class="cp-wrap"><table data-source="bycourt" data-row-key="court"><thead><tr><th data-field="court">Court or county</th><th data-field="state">State</th><th data-field="filings">Filings</th><th data-field="rej_rate">Rejection rate</th></tr></thead><tbody data-draw="courtRows"></tbody></table></div></div></section>
 <section class="cp-card" id="s-recent"><h2>Recent filings matching state, court, case type and status</h2><div class="cp-wrap"><table data-source="srecent" data-row-key="filing_id"><thead><tr><th data-field="filing_id">Filing</th><th data-field="submitted">Submitted</th><th data-field="state">State</th><th data-field="court">Court</th><th data-field="case_type">Case type</th><th data-field="status">Status</th></tr></thead><tbody data-draw="sRecent"></tbody></table></div></section>
+</div>
+<div class="cp-page" id="raw" data-page="raw" hidden>
+<p>The unfiltered sample data behind the dashboard. All of it is made up. By state filters do not apply here.</p>
+<section class="cp-card"><h2>Download</h2><ul><li><a href="data/monthly.csv" download>monthly.csv</a> <span class="cp-sub">Monthly totals, 12 rows</span></li><li><a href="data/accounts.csv" download>accounts.csv</a> <span class="cp-sub">Accounts by month, state and plan, 42 rows</span></li><li><a href="data/cube.csv" download>cube.csv</a> <span class="cp-sub">Filing counts by month, state, court, type, plan and status, 1,296 rows</span></li><li><a href="data/recent.csv" download>recent.csv</a> <span class="cp-sub">Recent filings, 10 rows</span></li><li><a href="data/plans.csv" download>plans.csv</a> <span class="cp-sub">Accounts by plan (latest month), 3 rows</span></li><li><a href="data/california.csv" download>california.csv</a> <span class="cp-sub">California early access by county, 4 rows</span></li></ul></section>
+<div class="cp-filters"><label>Dataset<select class="dash-select" id="raw-set"><option value="monthly">Monthly totals</option><option value="accounts">Accounts by month, state and plan</option><option value="cube">Filing counts by month, state, court, type, plan and status</option><option value="recent">Recent filings</option><option value="plans">Accounts by plan (latest month)</option><option value="california">California early access by county</option></select></label><label>Search rows<input class="dash-select" id="raw-q" type="search"></label><button type="button" class="cp-btn" id="raw-prev">Previous</button><button type="button" class="cp-btn" id="raw-next">Next</button></div>
+<p class="cp-sub" id="raw-count"></p><section class="cp-card"><div class="cp-wrap" data-draw="raw"></div></section>
 </div>
 </div>
 <script>
@@ -156,4 +162,16 @@ function openPage(id){document.querySelectorAll('[data-page]').forEach(s=>{s.hid
 document.querySelectorAll('[data-tab]').forEach(b=>b.addEventListener('click',()=>{openPage(b.dataset.tab);dash.setLink(b.dataset.tab);}));
 if(location.hash==='#states')openPage('states');
 </script>
-</div></body></html>
+<script>
+(()=>{let page=0;const $=id=>document.getElementById(id);
+const show=(el)=>{const all=dash.data($('raw-set').value).data,q=$('raw-q').value.trim().toLowerCase();
+ const rows=q?all.filter(r=>Object.values(r).join(' ').toLowerCase().includes(q)):all,pages=Math.max(1,Math.ceil(rows.length/100));page=Math.min(Math.max(page,0),pages-1);
+ const t=document.createElement('table'),cols=Object.keys(all[0]);const hr=t.createTHead().insertRow();cols.forEach(c=>hr.appendChild(document.createElement('th')).textContent=c);
+ const b=t.createTBody();rows.slice(page*100,page*100+100).forEach(r=>{const tr=b.insertRow();cols.forEach(c=>tr.insertCell().textContent=r[c]);});el.replaceChildren(t);
+ $('raw-count').textContent=rows.length.toLocaleString()+' of '+all.length.toLocaleString()+' rows, page '+(page+1)+' of '+pages;$('raw-prev').disabled=page===0;$('raw-next').disabled=page===pages-1;};
+const redraw=()=>document.querySelectorAll('[data-draw="raw"]').forEach(show);
+dash.draw('raw',show);
+$('raw-set').onchange=()=>{page=0;$('raw-q').value='';redraw();};$('raw-q').oninput=()=>{page=0;redraw();};
+$('raw-prev').onclick=()=>{page--;redraw();};$('raw-next').onclick=()=>{page++;redraw();};
+if(location.hash==='#raw')document.querySelector('[data-tab="raw"]').click();})();
+</script></div></body></html>

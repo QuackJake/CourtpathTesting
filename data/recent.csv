@@ -1,0 +1,11 @@
+filing_id,submitted,firm,court,case_type,status,state
+SAMPLE-1042,2026-12-09 11:52,Sample Firm A,3rd District,Civil,Accepted,Utah
+SAMPLE-1041,2026-12-09 11:20,Sample Firm B,Los Angeles,Probate,Accepted,California
+SAMPLE-1040,2026-12-09 10:47,Sample Firm C,2nd District,Eviction,Pending,Utah
+SAMPLE-1039,2026-12-09 09:58,Sample Firm D,5th District,Family,Accepted,Utah
+SAMPLE-1038,2026-12-09 09:15,Sample Firm E,San Diego,Debt collection,Accepted,California
+SAMPLE-1037,2026-12-08 16:41,Sample Firm F,3rd District,Civil,Rejected,Utah
+SAMPLE-1036,2026-12-08 15:03,Sample Firm G,4th District,Probate,Accepted,Utah
+SAMPLE-1035,2026-12-08 13:27,Sample Firm H,Santa Clara,Eviction,Accepted,California
+SAMPLE-1034,2026-12-08 11:10,Sample Firm I,5th District,Family,Pending,Utah
+SAMPLE-1033,2026-12-08 09:34,Sample Firm J,1st District,Debt collection,Accepted,Utah
