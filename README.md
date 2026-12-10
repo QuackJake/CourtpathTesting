@@ -2,9 +2,7 @@
 
 https://quackjake.github.io/CourtpathTesting/
 
-The link above is the original single-page mockup (`index.html`). The rest of this repository is the Next.js version.
-
-## Next.js dashboard (mockup)
+The link above is the deployed dashboard. Every push to `main` rebuilds it (`.github/workflows/pages.yml`).
 
 **All data is made up.** Next.js (App Router), TypeScript, Tailwind CSS v4, Recharts.
 
@@ -30,8 +28,8 @@ npm run dev     # http://localhost:3000
 ### Making it real
 
 1. Replace `getDataset()` in `lib/data.ts` with database or API calls that return the shapes in `lib/types.ts`.
-2. Add sign-in before any real data. The CSVs in `public/` are readable by anyone, so remove them.
-3. Pages are built once at build time. For live numbers, make them dynamic or set `revalidate`.
+2. Add sign-in before any real data. The CSVs in `public/` are readable by anyone, so remove them. GitHub Pages is public and static, so real data also means moving to a host with a server.
+3. Pages are built once at build time. For live numbers, remove `output: "export"` from `next.config.ts`, then make them dynamic or set `revalidate`.
 4. Metric definitions are proposals: see "What we need from the dev team" on the Overview page.
 
 ### To confirm with the developers
