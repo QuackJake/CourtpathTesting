@@ -1,0 +1,39 @@
+@import "tailwindcss";
+
+/* Dark theme for the back-office dashboard, so it is not mistaken for the customer app.
+   Names, fonts and radii follow the Courtpath sign-in page (--cp-* variables); colors are dark versions. */
+@theme {
+  --font-sans: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Inter, Roboto, "Helvetica Neue", Arial, sans-serif;
+
+  --color-bg: #141210;
+  --color-surface: #1e1b19;
+  --color-sunken: #292524;
+  --color-border: #35302d;
+  --color-border-strong: #4a433f;
+  --color-text: #f5f5f4;
+  --color-secondary: #d6d3d1;
+  --color-muted: #a8a29e;
+  --color-accent: #d68a2c;
+  --color-accent-hover: #e7a04a;
+  --color-accent-soft: #3a2a14;
+  --color-accent-text: #f2b866;
+  --color-success-bg: #17301d;
+  --color-success-text: #8fd19b;
+  --color-danger-bg: #3d1a17;
+  --color-danger-text: #f5a29a;
+  --color-warning-bg: #38290c;
+  --color-warning-text: #f4cd7a;
+  --color-warning-border: #6b501b;
+
+  --radius-control: 8px;
+  --radius-card: 14px;
+  --shadow-card: 0 1px 3px rgba(0, 0, 0, 0.4), 0 8px 24px rgba(0, 0, 0, 0.25);
+}
+
+body {
+  background: var(--color-bg);
+  color: var(--color-text);
+  font-family: var(--font-sans);
+  font-size: 15px;
+  color-scheme: dark;
+}

@@ -1,0 +1,1297 @@
+month,state,court,case_type,plan,status,filings
+2025-12,Utah,1st District,Civil,Basic,Accepted,2
+2025-12,Utah,1st District,Civil,Firm,Accepted,3
+2025-12,Utah,1st District,Civil,Unlimited,Accepted,11
+2025-12,Utah,1st District,Debt collection,Firm,Accepted,3
+2025-12,Utah,1st District,Debt collection,Unlimited,Accepted,4
+2025-12,Utah,1st District,Eviction,Basic,Accepted,2
+2025-12,Utah,1st District,Eviction,Unlimited,Accepted,3
+2025-12,Utah,1st District,Family,Basic,Accepted,1
+2025-12,Utah,1st District,Family,Firm,Accepted,3
+2025-12,Utah,1st District,Family,Unlimited,Accepted,10
+2025-12,Utah,1st District,Probate,Basic,Accepted,1
+2025-12,Utah,1st District,Probate,Firm,Accepted,1
+2025-12,Utah,1st District,Probate,Unlimited,Accepted,4
+2025-12,Utah,2nd District,Civil,Basic,Accepted,8
+2025-12,Utah,2nd District,Civil,Firm,Accepted,15
+2025-12,Utah,2nd District,Civil,Firm,Rejected,1
+2025-12,Utah,2nd District,Civil,Unlimited,Accepted,28
+2025-12,Utah,2nd District,Civil,Unlimited,Rejected,1
+2025-12,Utah,2nd District,Debt collection,Basic,Accepted,1
+2025-12,Utah,2nd District,Debt collection,Firm,Accepted,4
+2025-12,Utah,2nd District,Debt collection,Unlimited,Accepted,19
+2025-12,Utah,2nd District,Debt collection,Unlimited,Rejected,1
+2025-12,Utah,2nd District,Eviction,Basic,Accepted,3
+2025-12,Utah,2nd District,Eviction,Firm,Accepted,1
+2025-12,Utah,2nd District,Eviction,Unlimited,Accepted,3
+2025-12,Utah,2nd District,Eviction,Unlimited,Rejected,1
+2025-12,Utah,2nd District,Family,Basic,Accepted,12
+2025-12,Utah,2nd District,Family,Firm,Accepted,4
+2025-12,Utah,2nd District,Family,Unlimited,Accepted,22
+2025-12,Utah,2nd District,Probate,Basic,Accepted,2
+2025-12,Utah,2nd District,Probate,Firm,Accepted,3
+2025-12,Utah,2nd District,Probate,Unlimited,Accepted,14
+2025-12,Utah,2nd District,Probate,Unlimited,Rejected,1
+2025-12,Utah,3rd District,Civil,Basic,Accepted,41
+2025-12,Utah,3rd District,Civil,Basic,Rejected,2
+2025-12,Utah,3rd District,Civil,Firm,Accepted,32
+2025-12,Utah,3rd District,Civil,Unlimited,Accepted,108
+2025-12,Utah,3rd District,Civil,Unlimited,Rejected,6
+2025-12,Utah,3rd District,Debt collection,Basic,Accepted,10
+2025-12,Utah,3rd District,Debt collection,Basic,Rejected,1
+2025-12,Utah,3rd District,Debt collection,Firm,Accepted,14
+2025-12,Utah,3rd District,Debt collection,Firm,Rejected,1
+2025-12,Utah,3rd District,Debt collection,Unlimited,Accepted,39
+2025-12,Utah,3rd District,Debt collection,Unlimited,Rejected,1
+2025-12,Utah,3rd District,Eviction,Basic,Accepted,8
+2025-12,Utah,3rd District,Eviction,Firm,Accepted,7
+2025-12,Utah,3rd District,Eviction,Unlimited,Accepted,18
+2025-12,Utah,3rd District,Family,Basic,Accepted,26
+2025-12,Utah,3rd District,Family,Basic,Rejected,4
+2025-12,Utah,3rd District,Family,Firm,Accepted,25
+2025-12,Utah,3rd District,Family,Firm,Rejected,1
+2025-12,Utah,3rd District,Family,Unlimited,Accepted,65
+2025-12,Utah,3rd District,Family,Unlimited,Rejected,4
+2025-12,Utah,3rd District,Probate,Basic,Accepted,12
+2025-12,Utah,3rd District,Probate,Firm,Accepted,14
+2025-12,Utah,3rd District,Probate,Firm,Rejected,1
+2025-12,Utah,3rd District,Probate,Unlimited,Accepted,39
+2025-12,Utah,4th District,Civil,Basic,Accepted,15
+2025-12,Utah,4th District,Civil,Firm,Accepted,10
+2025-12,Utah,4th District,Civil,Firm,Rejected,1
+2025-12,Utah,4th District,Civil,Unlimited,Accepted,52
+2025-12,Utah,4th District,Civil,Unlimited,Rejected,1
+2025-12,Utah,4th District,Debt collection,Basic,Accepted,8
+2025-12,Utah,4th District,Debt collection,Firm,Accepted,6
+2025-12,Utah,4th District,Debt collection,Unlimited,Accepted,17
+2025-12,Utah,4th District,Debt collection,Unlimited,Rejected,1
+2025-12,Utah,4th District,Eviction,Basic,Accepted,10
+2025-12,Utah,4th District,Eviction,Firm,Accepted,6
+2025-12,Utah,4th District,Eviction,Firm,Rejected,1
+2025-12,Utah,4th District,Eviction,Unlimited,Accepted,14
+2025-12,Utah,4th District,Family,Basic,Accepted,13
+2025-12,Utah,4th District,Family,Firm,Accepted,7
+2025-12,Utah,4th District,Family,Firm,Rejected,2
+2025-12,Utah,4th District,Family,Unlimited,Accepted,37
+2025-12,Utah,4th District,Family,Unlimited,Rejected,5
+2025-12,Utah,4th District,Probate,Basic,Accepted,7
+2025-12,Utah,4th District,Probate,Firm,Accepted,4
+2025-12,Utah,4th District,Probate,Unlimited,Accepted,26
+2025-12,Utah,4th District,Probate,Unlimited,Rejected,1
+2025-12,Utah,5th District,Civil,Basic,Accepted,4
+2025-12,Utah,5th District,Civil,Firm,Accepted,6
+2025-12,Utah,5th District,Civil,Unlimited,Accepted,29
+2025-12,Utah,5th District,Civil,Unlimited,Rejected,3
+2025-12,Utah,5th District,Debt collection,Basic,Accepted,2
+2025-12,Utah,5th District,Debt collection,Firm,Accepted,1
+2025-12,Utah,5th District,Debt collection,Unlimited,Accepted,4
+2025-12,Utah,5th District,Eviction,Basic,Accepted,1
+2025-12,Utah,5th District,Eviction,Firm,Accepted,1
+2025-12,Utah,5th District,Eviction,Unlimited,Accepted,7
+2025-12,Utah,5th District,Family,Basic,Accepted,9
+2025-12,Utah,5th District,Family,Firm,Accepted,3
+2025-12,Utah,5th District,Family,Unlimited,Accepted,15
+2025-12,Utah,5th District,Probate,Basic,Accepted,2
+2025-12,Utah,5th District,Probate,Firm,Accepted,3
+2025-12,Utah,5th District,Probate,Unlimited,Accepted,5
+2026-01,Utah,1st District,Civil,Basic,Accepted,2
+2026-01,Utah,1st District,Civil,Firm,Accepted,2
+2026-01,Utah,1st District,Civil,Unlimited,Accepted,13
+2026-01,Utah,1st District,Debt collection,Basic,Accepted,1
+2026-01,Utah,1st District,Debt collection,Firm,Accepted,1
+2026-01,Utah,1st District,Debt collection,Firm,Rejected,1
+2026-01,Utah,1st District,Debt collection,Unlimited,Accepted,4
+2026-01,Utah,1st District,Eviction,Unlimited,Accepted,2
+2026-01,Utah,1st District,Family,Firm,Accepted,2
+2026-01,Utah,1st District,Family,Unlimited,Accepted,12
+2026-01,Utah,1st District,Probate,Basic,Accepted,3
+2026-01,Utah,1st District,Probate,Firm,Accepted,2
+2026-01,Utah,1st District,Probate,Unlimited,Accepted,8
+2026-01,Utah,1st District,Probate,Unlimited,Rejected,2
+2026-01,Utah,2nd District,Civil,Basic,Accepted,15
+2026-01,Utah,2nd District,Civil,Firm,Accepted,22
+2026-01,Utah,2nd District,Civil,Unlimited,Accepted,40
+2026-01,Utah,2nd District,Debt collection,Basic,Accepted,4
+2026-01,Utah,2nd District,Debt collection,Basic,Rejected,1
+2026-01,Utah,2nd District,Debt collection,Firm,Accepted,6
+2026-01,Utah,2nd District,Debt collection,Unlimited,Accepted,18
+2026-01,Utah,2nd District,Eviction,Basic,Accepted,6
+2026-01,Utah,2nd District,Eviction,Unlimited,Accepted,8
+2026-01,Utah,2nd District,Family,Basic,Accepted,13
+2026-01,Utah,2nd District,Family,Basic,Rejected,1
+2026-01,Utah,2nd District,Family,Firm,Accepted,7
+2026-01,Utah,2nd District,Family,Unlimited,Accepted,22
+2026-01,Utah,2nd District,Family,Unlimited,Rejected,3
+2026-01,Utah,2nd District,Probate,Basic,Accepted,9
+2026-01,Utah,2nd District,Probate,Basic,Rejected,1
+2026-01,Utah,2nd District,Probate,Firm,Accepted,2
+2026-01,Utah,2nd District,Probate,Unlimited,Accepted,23
+2026-01,Utah,3rd District,Civil,Basic,Accepted,44
+2026-01,Utah,3rd District,Civil,Basic,Rejected,2
+2026-01,Utah,3rd District,Civil,Firm,Accepted,30
+2026-01,Utah,3rd District,Civil,Firm,Rejected,1
+2026-01,Utah,3rd District,Civil,Unlimited,Accepted,107
+2026-01,Utah,3rd District,Civil,Unlimited,Rejected,5
+2026-01,Utah,3rd District,Debt collection,Basic,Accepted,19
+2026-01,Utah,3rd District,Debt collection,Firm,Accepted,16
+2026-01,Utah,3rd District,Debt collection,Unlimited,Accepted,50
+2026-01,Utah,3rd District,Debt collection,Unlimited,Rejected,2
+2026-01,Utah,3rd District,Eviction,Basic,Accepted,10
+2026-01,Utah,3rd District,Eviction,Firm,Accepted,13
+2026-01,Utah,3rd District,Eviction,Unlimited,Accepted,30
+2026-01,Utah,3rd District,Eviction,Unlimited,Rejected,1
+2026-01,Utah,3rd District,Family,Basic,Accepted,24
+2026-01,Utah,3rd District,Family,Basic,Rejected,2
+2026-01,Utah,3rd District,Family,Firm,Accepted,22
+2026-01,Utah,3rd District,Family,Unlimited,Accepted,74
+2026-01,Utah,3rd District,Family,Unlimited,Rejected,4
+2026-01,Utah,3rd District,Probate,Basic,Accepted,27
+2026-01,Utah,3rd District,Probate,Firm,Accepted,10
+2026-01,Utah,3rd District,Probate,Firm,Rejected,1
+2026-01,Utah,3rd District,Probate,Unlimited,Accepted,53
+2026-01,Utah,3rd District,Probate,Unlimited,Rejected,3
+2026-01,Utah,4th District,Civil,Basic,Accepted,18
+2026-01,Utah,4th District,Civil,Basic,Rejected,2
+2026-01,Utah,4th District,Civil,Firm,Accepted,22
+2026-01,Utah,4th District,Civil,Firm,Rejected,1
+2026-01,Utah,4th District,Civil,Unlimited,Accepted,54
+2026-01,Utah,4th District,Civil,Unlimited,Rejected,3
+2026-01,Utah,4th District,Debt collection,Basic,Accepted,11
+2026-01,Utah,4th District,Debt collection,Firm,Accepted,9
+2026-01,Utah,4th District,Debt collection,Firm,Rejected,1
+2026-01,Utah,4th District,Debt collection,Unlimited,Accepted,18
+2026-01,Utah,4th District,Debt collection,Unlimited,Rejected,5
+2026-01,Utah,4th District,Eviction,Basic,Accepted,9
+2026-01,Utah,4th District,Eviction,Basic,Rejected,1
+2026-01,Utah,4th District,Eviction,Firm,Accepted,2
+2026-01,Utah,4th District,Eviction,Unlimited,Accepted,14
+2026-01,Utah,4th District,Family,Basic,Accepted,17
+2026-01,Utah,4th District,Family,Basic,Rejected,1
+2026-01,Utah,4th District,Family,Firm,Accepted,8
+2026-01,Utah,4th District,Family,Firm,Rejected,1
+2026-01,Utah,4th District,Family,Unlimited,Accepted,36
+2026-01,Utah,4th District,Family,Unlimited,Rejected,2
+2026-01,Utah,4th District,Probate,Basic,Accepted,9
+2026-01,Utah,4th District,Probate,Firm,Accepted,7
+2026-01,Utah,4th District,Probate,Unlimited,Accepted,28
+2026-01,Utah,4th District,Probate,Unlimited,Rejected,2
+2026-01,Utah,5th District,Civil,Basic,Accepted,7
+2026-01,Utah,5th District,Civil,Firm,Accepted,10
+2026-01,Utah,5th District,Civil,Unlimited,Accepted,17
+2026-01,Utah,5th District,Civil,Unlimited,Rejected,1
+2026-01,Utah,5th District,Debt collection,Basic,Accepted,1
+2026-01,Utah,5th District,Debt collection,Firm,Accepted,1
+2026-01,Utah,5th District,Debt collection,Firm,Rejected,1
+2026-01,Utah,5th District,Debt collection,Unlimited,Accepted,7
+2026-01,Utah,5th District,Eviction,Basic,Accepted,2
+2026-01,Utah,5th District,Eviction,Unlimited,Accepted,5
+2026-01,Utah,5th District,Family,Basic,Accepted,7
+2026-01,Utah,5th District,Family,Firm,Accepted,10
+2026-01,Utah,5th District,Family,Unlimited,Accepted,20
+2026-01,Utah,5th District,Family,Unlimited,Rejected,1
+2026-01,Utah,5th District,Probate,Basic,Accepted,4
+2026-01,Utah,5th District,Probate,Firm,Accepted,3
+2026-01,Utah,5th District,Probate,Unlimited,Accepted,6
+2026-02,Utah,1st District,Civil,Basic,Accepted,5
+2026-02,Utah,1st District,Civil,Firm,Accepted,2
+2026-02,Utah,1st District,Civil,Unlimited,Accepted,11
+2026-02,Utah,1st District,Civil,Unlimited,Rejected,1
+2026-02,Utah,1st District,Debt collection,Basic,Accepted,1
+2026-02,Utah,1st District,Debt collection,Firm,Accepted,1
+2026-02,Utah,1st District,Debt collection,Unlimited,Accepted,4
+2026-02,Utah,1st District,Eviction,Basic,Accepted,1
+2026-02,Utah,1st District,Eviction,Unlimited,Accepted,3
+2026-02,Utah,1st District,Family,Basic,Accepted,2
+2026-02,Utah,1st District,Family,Firm,Accepted,6
+2026-02,Utah,1st District,Family,Unlimited,Accepted,11
+2026-02,Utah,1st District,Family,Unlimited,Rejected,1
+2026-02,Utah,1st District,Probate,Basic,Accepted,2
+2026-02,Utah,1st District,Probate,Firm,Accepted,2
+2026-02,Utah,1st District,Probate,Unlimited,Accepted,6
+2026-02,Utah,2nd District,Civil,Basic,Accepted,12
+2026-02,Utah,2nd District,Civil,Firm,Accepted,11
+2026-02,Utah,2nd District,Civil,Firm,Rejected,1
+2026-02,Utah,2nd District,Civil,Unlimited,Accepted,32
+2026-02,Utah,2nd District,Civil,Unlimited,Rejected,1
+2026-02,Utah,2nd District,Debt collection,Basic,Accepted,4
+2026-02,Utah,2nd District,Debt collection,Firm,Accepted,5
+2026-02,Utah,2nd District,Debt collection,Unlimited,Accepted,13
+2026-02,Utah,2nd District,Eviction,Basic,Accepted,1
+2026-02,Utah,2nd District,Eviction,Firm,Accepted,5
+2026-02,Utah,2nd District,Eviction,Unlimited,Accepted,7
+2026-02,Utah,2nd District,Eviction,Unlimited,Rejected,1
+2026-02,Utah,2nd District,Family,Basic,Accepted,8
+2026-02,Utah,2nd District,Family,Firm,Accepted,7
+2026-02,Utah,2nd District,Family,Unlimited,Accepted,36
+2026-02,Utah,2nd District,Family,Unlimited,Rejected,2
+2026-02,Utah,2nd District,Probate,Basic,Accepted,6
+2026-02,Utah,2nd District,Probate,Firm,Accepted,3
+2026-02,Utah,2nd District,Probate,Firm,Rejected,1
+2026-02,Utah,2nd District,Probate,Unlimited,Accepted,18
+2026-02,Utah,3rd District,Civil,Basic,Accepted,33
+2026-02,Utah,3rd District,Civil,Basic,Rejected,3
+2026-02,Utah,3rd District,Civil,Firm,Accepted,29
+2026-02,Utah,3rd District,Civil,Firm,Rejected,2
+2026-02,Utah,3rd District,Civil,Unlimited,Accepted,86
+2026-02,Utah,3rd District,Civil,Unlimited,Rejected,5
+2026-02,Utah,3rd District,Debt collection,Basic,Accepted,14
+2026-02,Utah,3rd District,Debt collection,Basic,Rejected,3
+2026-02,Utah,3rd District,Debt collection,Firm,Accepted,9
+2026-02,Utah,3rd District,Debt collection,Unlimited,Accepted,41
+2026-02,Utah,3rd District,Debt collection,Unlimited,Rejected,1
+2026-02,Utah,3rd District,Eviction,Basic,Accepted,8
+2026-02,Utah,3rd District,Eviction,Basic,Rejected,1
+2026-02,Utah,3rd District,Eviction,Firm,Accepted,3
+2026-02,Utah,3rd District,Eviction,Unlimited,Accepted,27
+2026-02,Utah,3rd District,Eviction,Unlimited,Rejected,3
+2026-02,Utah,3rd District,Family,Basic,Accepted,28
+2026-02,Utah,3rd District,Family,Basic,Rejected,1
+2026-02,Utah,3rd District,Family,Firm,Accepted,27
+2026-02,Utah,3rd District,Family,Firm,Rejected,2
+2026-02,Utah,3rd District,Family,Unlimited,Accepted,82
+2026-02,Utah,3rd District,Family,Unlimited,Rejected,3
+2026-02,Utah,3rd District,Probate,Basic,Accepted,21
+2026-02,Utah,3rd District,Probate,Firm,Accepted,15
+2026-02,Utah,3rd District,Probate,Firm,Rejected,1
+2026-02,Utah,3rd District,Probate,Unlimited,Accepted,48
+2026-02,Utah,3rd District,Probate,Unlimited,Rejected,1
+2026-02,Utah,4th District,Civil,Basic,Accepted,20
+2026-02,Utah,4th District,Civil,Basic,Rejected,1
+2026-02,Utah,4th District,Civil,Firm,Accepted,22
+2026-02,Utah,4th District,Civil,Unlimited,Accepted,46
+2026-02,Utah,4th District,Civil,Unlimited,Rejected,4
+2026-02,Utah,4th District,Debt collection,Basic,Accepted,11
+2026-02,Utah,4th District,Debt collection,Firm,Accepted,6
+2026-02,Utah,4th District,Debt collection,Unlimited,Accepted,25
+2026-02,Utah,4th District,Eviction,Basic,Accepted,4
+2026-02,Utah,4th District,Eviction,Firm,Accepted,7
+2026-02,Utah,4th District,Eviction,Unlimited,Accepted,12
+2026-02,Utah,4th District,Family,Basic,Accepted,20
+2026-02,Utah,4th District,Family,Basic,Rejected,3
+2026-02,Utah,4th District,Family,Firm,Accepted,28
+2026-02,Utah,4th District,Family,Firm,Rejected,1
+2026-02,Utah,4th District,Family,Unlimited,Accepted,47
+2026-02,Utah,4th District,Probate,Basic,Accepted,15
+2026-02,Utah,4th District,Probate,Firm,Accepted,5
+2026-02,Utah,4th District,Probate,Unlimited,Accepted,34
+2026-02,Utah,5th District,Civil,Basic,Accepted,9
+2026-02,Utah,5th District,Civil,Firm,Accepted,8
+2026-02,Utah,5th District,Civil,Unlimited,Accepted,29
+2026-02,Utah,5th District,Debt collection,Basic,Accepted,1
+2026-02,Utah,5th District,Debt collection,Firm,Accepted,1
+2026-02,Utah,5th District,Debt collection,Unlimited,Accepted,6
+2026-02,Utah,5th District,Eviction,Basic,Accepted,1
+2026-02,Utah,5th District,Eviction,Firm,Accepted,1
+2026-02,Utah,5th District,Eviction,Unlimited,Accepted,4
+2026-02,Utah,5th District,Family,Basic,Accepted,8
+2026-02,Utah,5th District,Family,Firm,Accepted,5
+2026-02,Utah,5th District,Family,Unlimited,Accepted,17
+2026-02,Utah,5th District,Family,Unlimited,Rejected,1
+2026-02,Utah,5th District,Probate,Basic,Accepted,8
+2026-02,Utah,5th District,Probate,Firm,Accepted,2
+2026-02,Utah,5th District,Probate,Unlimited,Accepted,8
+2026-03,Utah,1st District,Civil,Basic,Accepted,3
+2026-03,Utah,1st District,Civil,Firm,Accepted,2
+2026-03,Utah,1st District,Civil,Unlimited,Accepted,13
+2026-03,Utah,1st District,Debt collection,Basic,Accepted,1
+2026-03,Utah,1st District,Debt collection,Unlimited,Accepted,5
+2026-03,Utah,1st District,Eviction,Basic,Accepted,2
+2026-03,Utah,1st District,Eviction,Firm,Accepted,2
+2026-03,Utah,1st District,Eviction,Unlimited,Accepted,4
+2026-03,Utah,1st District,Family,Basic,Accepted,4
+2026-03,Utah,1st District,Family,Firm,Accepted,3
+2026-03,Utah,1st District,Family,Unlimited,Accepted,14
+2026-03,Utah,1st District,Probate,Basic,Accepted,4
+2026-03,Utah,1st District,Probate,Firm,Accepted,4
+2026-03,Utah,1st District,Probate,Unlimited,Accepted,6
+2026-03,Utah,2nd District,Civil,Basic,Accepted,17
+2026-03,Utah,2nd District,Civil,Basic,Rejected,1
+2026-03,Utah,2nd District,Civil,Firm,Accepted,9
+2026-03,Utah,2nd District,Civil,Firm,Rejected,3
+2026-03,Utah,2nd District,Civil,Unlimited,Accepted,37
+2026-03,Utah,2nd District,Civil,Unlimited,Rejected,1
+2026-03,Utah,2nd District,Debt collection,Basic,Accepted,3
+2026-03,Utah,2nd District,Debt collection,Firm,Accepted,3
+2026-03,Utah,2nd District,Debt collection,Firm,Rejected,2
+2026-03,Utah,2nd District,Debt collection,Unlimited,Accepted,14
+2026-03,Utah,2nd District,Debt collection,Unlimited,Rejected,1
+2026-03,Utah,2nd District,Eviction,Basic,Accepted,6
+2026-03,Utah,2nd District,Eviction,Basic,Rejected,1
+2026-03,Utah,2nd District,Eviction,Firm,Accepted,3
+2026-03,Utah,2nd District,Eviction,Unlimited,Accepted,7
+2026-03,Utah,2nd District,Family,Basic,Accepted,10
+2026-03,Utah,2nd District,Family,Firm,Accepted,17
+2026-03,Utah,2nd District,Family,Unlimited,Accepted,38
+2026-03,Utah,2nd District,Family,Unlimited,Rejected,1
+2026-03,Utah,2nd District,Probate,Basic,Accepted,11
+2026-03,Utah,2nd District,Probate,Firm,Accepted,2
+2026-03,Utah,2nd District,Probate,Unlimited,Accepted,22
+2026-03,Utah,2nd District,Probate,Unlimited,Rejected,1
+2026-03,Utah,3rd District,Civil,Basic,Accepted,48
+2026-03,Utah,3rd District,Civil,Basic,Rejected,2
+2026-03,Utah,3rd District,Civil,Firm,Accepted,29
+2026-03,Utah,3rd District,Civil,Unlimited,Accepted,125
+2026-03,Utah,3rd District,Civil,Unlimited,Rejected,7
+2026-03,Utah,3rd District,Debt collection,Basic,Accepted,14
+2026-03,Utah,3rd District,Debt collection,Basic,Rejected,1
+2026-03,Utah,3rd District,Debt collection,Firm,Accepted,9
+2026-03,Utah,3rd District,Debt collection,Firm,Rejected,1
+2026-03,Utah,3rd District,Debt collection,Unlimited,Accepted,46
+2026-03,Utah,3rd District,Debt collection,Unlimited,Rejected,2
+2026-03,Utah,3rd District,Eviction,Basic,Accepted,9
+2026-03,Utah,3rd District,Eviction,Firm,Accepted,5
+2026-03,Utah,3rd District,Eviction,Unlimited,Accepted,33
+2026-03,Utah,3rd District,Family,Basic,Accepted,39
+2026-03,Utah,3rd District,Family,Basic,Rejected,2
+2026-03,Utah,3rd District,Family,Firm,Accepted,32
+2026-03,Utah,3rd District,Family,Firm,Rejected,1
+2026-03,Utah,3rd District,Family,Unlimited,Accepted,98
+2026-03,Utah,3rd District,Family,Unlimited,Rejected,3
+2026-03,Utah,3rd District,Probate,Basic,Accepted,21
+2026-03,Utah,3rd District,Probate,Firm,Accepted,14
+2026-03,Utah,3rd District,Probate,Firm,Rejected,1
+2026-03,Utah,3rd District,Probate,Unlimited,Accepted,40
+2026-03,Utah,3rd District,Probate,Unlimited,Rejected,2
+2026-03,Utah,4th District,Civil,Basic,Accepted,29
+2026-03,Utah,4th District,Civil,Basic,Rejected,1
+2026-03,Utah,4th District,Civil,Firm,Accepted,27
+2026-03,Utah,4th District,Civil,Firm,Rejected,1
+2026-03,Utah,4th District,Civil,Unlimited,Accepted,60
+2026-03,Utah,4th District,Civil,Unlimited,Rejected,3
+2026-03,Utah,4th District,Debt collection,Basic,Accepted,6
+2026-03,Utah,4th District,Debt collection,Firm,Accepted,6
+2026-03,Utah,4th District,Debt collection,Unlimited,Accepted,28
+2026-03,Utah,4th District,Debt collection,Unlimited,Rejected,1
+2026-03,Utah,4th District,Eviction,Basic,Accepted,5
+2026-03,Utah,4th District,Eviction,Firm,Accepted,2
+2026-03,Utah,4th District,Eviction,Unlimited,Accepted,16
+2026-03,Utah,4th District,Eviction,Unlimited,Rejected,1
+2026-03,Utah,4th District,Family,Basic,Accepted,21
+2026-03,Utah,4th District,Family,Basic,Rejected,1
+2026-03,Utah,4th District,Family,Firm,Accepted,13
+2026-03,Utah,4th District,Family,Firm,Rejected,1
+2026-03,Utah,4th District,Family,Unlimited,Accepted,37
+2026-03,Utah,4th District,Family,Unlimited,Rejected,4
+2026-03,Utah,4th District,Probate,Basic,Accepted,12
+2026-03,Utah,4th District,Probate,Firm,Accepted,9
+2026-03,Utah,4th District,Probate,Unlimited,Accepted,44
+2026-03,Utah,5th District,Civil,Basic,Accepted,10
+2026-03,Utah,5th District,Civil,Firm,Accepted,6
+2026-03,Utah,5th District,Civil,Firm,Rejected,1
+2026-03,Utah,5th District,Civil,Unlimited,Accepted,32
+2026-03,Utah,5th District,Civil,Unlimited,Rejected,1
+2026-03,Utah,5th District,Debt collection,Basic,Accepted,4
+2026-03,Utah,5th District,Debt collection,Firm,Accepted,4
+2026-03,Utah,5th District,Debt collection,Unlimited,Accepted,12
+2026-03,Utah,5th District,Eviction,Basic,Accepted,1
+2026-03,Utah,5th District,Eviction,Firm,Accepted,2
+2026-03,Utah,5th District,Eviction,Unlimited,Accepted,8
+2026-03,Utah,5th District,Family,Basic,Accepted,7
+2026-03,Utah,5th District,Family,Basic,Rejected,1
+2026-03,Utah,5th District,Family,Firm,Accepted,5
+2026-03,Utah,5th District,Family,Unlimited,Accepted,19
+2026-03,Utah,5th District,Family,Unlimited,Rejected,1
+2026-03,Utah,5th District,Probate,Basic,Accepted,3
+2026-03,Utah,5th District,Probate,Firm,Accepted,4
+2026-03,Utah,5th District,Probate,Unlimited,Accepted,10
+2026-04,Utah,1st District,Civil,Basic,Accepted,5
+2026-04,Utah,1st District,Civil,Firm,Accepted,3
+2026-04,Utah,1st District,Civil,Unlimited,Accepted,15
+2026-04,Utah,1st District,Civil,Unlimited,Rejected,1
+2026-04,Utah,1st District,Debt collection,Firm,Accepted,3
+2026-04,Utah,1st District,Debt collection,Unlimited,Accepted,4
+2026-04,Utah,1st District,Eviction,Firm,Accepted,1
+2026-04,Utah,1st District,Eviction,Unlimited,Accepted,1
+2026-04,Utah,1st District,Family,Basic,Accepted,2
+2026-04,Utah,1st District,Family,Firm,Accepted,3
+2026-04,Utah,1st District,Family,Unlimited,Accepted,6
+2026-04,Utah,1st District,Probate,Basic,Accepted,1
+2026-04,Utah,1st District,Probate,Firm,Accepted,2
+2026-04,Utah,1st District,Probate,Unlimited,Accepted,3
+2026-04,Utah,1st District,Probate,Unlimited,Rejected,1
+2026-04,Utah,2nd District,Civil,Basic,Accepted,11
+2026-04,Utah,2nd District,Civil,Firm,Accepted,14
+2026-04,Utah,2nd District,Civil,Unlimited,Accepted,36
+2026-04,Utah,2nd District,Civil,Unlimited,Rejected,5
+2026-04,Utah,2nd District,Debt collection,Basic,Accepted,3
+2026-04,Utah,2nd District,Debt collection,Firm,Accepted,5
+2026-04,Utah,2nd District,Debt collection,Unlimited,Accepted,21
+2026-04,Utah,2nd District,Eviction,Basic,Accepted,5
+2026-04,Utah,2nd District,Eviction,Firm,Accepted,4
+2026-04,Utah,2nd District,Eviction,Unlimited,Accepted,16
+2026-04,Utah,2nd District,Family,Basic,Accepted,6
+2026-04,Utah,2nd District,Family,Firm,Accepted,10
+2026-04,Utah,2nd District,Family,Unlimited,Accepted,43
+2026-04,Utah,2nd District,Family,Unlimited,Rejected,1
+2026-04,Utah,2nd District,Probate,Basic,Accepted,10
+2026-04,Utah,2nd District,Probate,Firm,Accepted,3
+2026-04,Utah,2nd District,Probate,Unlimited,Accepted,22
+2026-04,Utah,2nd District,Probate,Unlimited,Rejected,1
+2026-04,Utah,3rd District,Civil,Basic,Accepted,41
+2026-04,Utah,3rd District,Civil,Firm,Accepted,33
+2026-04,Utah,3rd District,Civil,Firm,Rejected,2
+2026-04,Utah,3rd District,Civil,Unlimited,Accepted,132
+2026-04,Utah,3rd District,Civil,Unlimited,Rejected,4
+2026-04,Utah,3rd District,Debt collection,Basic,Accepted,17
+2026-04,Utah,3rd District,Debt collection,Basic,Rejected,1
+2026-04,Utah,3rd District,Debt collection,Firm,Accepted,12
+2026-04,Utah,3rd District,Debt collection,Firm,Rejected,2
+2026-04,Utah,3rd District,Debt collection,Unlimited,Accepted,37
+2026-04,Utah,3rd District,Debt collection,Unlimited,Rejected,3
+2026-04,Utah,3rd District,Eviction,Basic,Accepted,11
+2026-04,Utah,3rd District,Eviction,Basic,Rejected,1
+2026-04,Utah,3rd District,Eviction,Firm,Accepted,9
+2026-04,Utah,3rd District,Eviction,Unlimited,Accepted,26
+2026-04,Utah,3rd District,Eviction,Unlimited,Rejected,1
+2026-04,Utah,3rd District,Family,Basic,Accepted,35
+2026-04,Utah,3rd District,Family,Basic,Rejected,2
+2026-04,Utah,3rd District,Family,Firm,Accepted,36
+2026-04,Utah,3rd District,Family,Unlimited,Accepted,93
+2026-04,Utah,3rd District,Family,Unlimited,Rejected,2
+2026-04,Utah,3rd District,Probate,Basic,Accepted,25
+2026-04,Utah,3rd District,Probate,Firm,Accepted,19
+2026-04,Utah,3rd District,Probate,Unlimited,Accepted,49
+2026-04,Utah,3rd District,Probate,Unlimited,Rejected,1
+2026-04,Utah,4th District,Civil,Basic,Accepted,25
+2026-04,Utah,4th District,Civil,Basic,Rejected,1
+2026-04,Utah,4th District,Civil,Firm,Accepted,14
+2026-04,Utah,4th District,Civil,Firm,Rejected,1
+2026-04,Utah,4th District,Civil,Unlimited,Accepted,62
+2026-04,Utah,4th District,Civil,Unlimited,Rejected,1
+2026-04,Utah,4th District,Debt collection,Basic,Accepted,6
+2026-04,Utah,4th District,Debt collection,Basic,Rejected,1
+2026-04,Utah,4th District,Debt collection,Firm,Accepted,8
+2026-04,Utah,4th District,Debt collection,Firm,Rejected,1
+2026-04,Utah,4th District,Debt collection,Unlimited,Accepted,23
+2026-04,Utah,4th District,Eviction,Basic,Accepted,3
+2026-04,Utah,4th District,Eviction,Firm,Accepted,5
+2026-04,Utah,4th District,Eviction,Unlimited,Accepted,15
+2026-04,Utah,4th District,Family,Basic,Accepted,21
+2026-04,Utah,4th District,Family,Basic,Rejected,1
+2026-04,Utah,4th District,Family,Firm,Accepted,15
+2026-04,Utah,4th District,Family,Firm,Rejected,1
+2026-04,Utah,4th District,Family,Unlimited,Accepted,41
+2026-04,Utah,4th District,Family,Unlimited,Rejected,3
+2026-04,Utah,4th District,Probate,Basic,Accepted,11
+2026-04,Utah,4th District,Probate,Firm,Accepted,10
+2026-04,Utah,4th District,Probate,Unlimited,Accepted,30
+2026-04,Utah,5th District,Civil,Basic,Accepted,7
+2026-04,Utah,5th District,Civil,Firm,Accepted,5
+2026-04,Utah,5th District,Civil,Unlimited,Accepted,20
+2026-04,Utah,5th District,Civil,Unlimited,Rejected,2
+2026-04,Utah,5th District,Debt collection,Basic,Accepted,3
+2026-04,Utah,5th District,Debt collection,Firm,Accepted,3
+2026-04,Utah,5th District,Debt collection,Unlimited,Accepted,13
+2026-04,Utah,5th District,Debt collection,Unlimited,Rejected,1
+2026-04,Utah,5th District,Eviction,Basic,Accepted,3
+2026-04,Utah,5th District,Eviction,Firm,Accepted,1
+2026-04,Utah,5th District,Eviction,Unlimited,Accepted,6
+2026-04,Utah,5th District,Family,Basic,Accepted,7
+2026-04,Utah,5th District,Family,Firm,Accepted,6
+2026-04,Utah,5th District,Family,Unlimited,Accepted,18
+2026-04,Utah,5th District,Family,Unlimited,Rejected,2
+2026-04,Utah,5th District,Probate,Basic,Accepted,4
+2026-04,Utah,5th District,Probate,Firm,Accepted,5
+2026-04,Utah,5th District,Probate,Unlimited,Accepted,14
+2026-05,Utah,1st District,Civil,Basic,Accepted,1
+2026-05,Utah,1st District,Civil,Firm,Accepted,4
+2026-05,Utah,1st District,Civil,Unlimited,Accepted,14
+2026-05,Utah,1st District,Debt collection,Basic,Accepted,2
+2026-05,Utah,1st District,Debt collection,Firm,Accepted,1
+2026-05,Utah,1st District,Debt collection,Unlimited,Accepted,3
+2026-05,Utah,1st District,Eviction,Basic,Accepted,1
+2026-05,Utah,1st District,Eviction,Firm,Accepted,1
+2026-05,Utah,1st District,Eviction,Unlimited,Accepted,6
+2026-05,Utah,1st District,Family,Basic,Accepted,7
+2026-05,Utah,1st District,Family,Firm,Accepted,1
+2026-05,Utah,1st District,Family,Unlimited,Accepted,4
+2026-05,Utah,1st District,Probate,Firm,Accepted,1
+2026-05,Utah,1st District,Probate,Unlimited,Accepted,12
+2026-05,Utah,2nd District,Civil,Basic,Accepted,9
+2026-05,Utah,2nd District,Civil,Firm,Accepted,12
+2026-05,Utah,2nd District,Civil,Unlimited,Accepted,29
+2026-05,Utah,2nd District,Civil,Unlimited,Rejected,3
+2026-05,Utah,2nd District,Debt collection,Basic,Accepted,4
+2026-05,Utah,2nd District,Debt collection,Firm,Accepted,6
+2026-05,Utah,2nd District,Debt collection,Unlimited,Accepted,14
+2026-05,Utah,2nd District,Eviction,Basic,Accepted,4
+2026-05,Utah,2nd District,Eviction,Firm,Accepted,7
+2026-05,Utah,2nd District,Eviction,Unlimited,Accepted,14
+2026-05,Utah,2nd District,Family,Basic,Accepted,18
+2026-05,Utah,2nd District,Family,Firm,Accepted,8
+2026-05,Utah,2nd District,Family,Unlimited,Accepted,33
+2026-05,Utah,2nd District,Family,Unlimited,Rejected,1
+2026-05,Utah,2nd District,Probate,Basic,Accepted,13
+2026-05,Utah,2nd District,Probate,Firm,Accepted,2
+2026-05,Utah,2nd District,Probate,Unlimited,Accepted,22
+2026-05,Utah,2nd District,Probate,Unlimited,Rejected,3
+2026-05,Utah,3rd District,Civil,Basic,Accepted,40
+2026-05,Utah,3rd District,Civil,Firm,Accepted,22
+2026-05,Utah,3rd District,Civil,Unlimited,Accepted,109
+2026-05,Utah,3rd District,Civil,Unlimited,Rejected,2
+2026-05,Utah,3rd District,Debt collection,Basic,Accepted,14
+2026-05,Utah,3rd District,Debt collection,Firm,Accepted,13
+2026-05,Utah,3rd District,Debt collection,Unlimited,Accepted,38
+2026-05,Utah,3rd District,Eviction,Basic,Accepted,10
+2026-05,Utah,3rd District,Eviction,Basic,Rejected,1
+2026-05,Utah,3rd District,Eviction,Firm,Accepted,5
+2026-05,Utah,3rd District,Eviction,Firm,Rejected,1
+2026-05,Utah,3rd District,Eviction,Unlimited,Accepted,27
+2026-05,Utah,3rd District,Eviction,Unlimited,Rejected,1
+2026-05,Utah,3rd District,Family,Basic,Accepted,36
+2026-05,Utah,3rd District,Family,Basic,Rejected,2
+2026-05,Utah,3rd District,Family,Firm,Accepted,38
+2026-05,Utah,3rd District,Family,Firm,Rejected,2
+2026-05,Utah,3rd District,Family,Unlimited,Accepted,93
+2026-05,Utah,3rd District,Family,Unlimited,Rejected,6
+2026-05,Utah,3rd District,Probate,Basic,Accepted,20
+2026-05,Utah,3rd District,Probate,Firm,Accepted,16
+2026-05,Utah,3rd District,Probate,Unlimited,Accepted,41
+2026-05,Utah,3rd District,Probate,Unlimited,Rejected,2
+2026-05,Utah,4th District,Civil,Basic,Accepted,23
+2026-05,Utah,4th District,Civil,Basic,Rejected,1
+2026-05,Utah,4th District,Civil,Firm,Accepted,21
+2026-05,Utah,4th District,Civil,Unlimited,Accepted,70
+2026-05,Utah,4th District,Civil,Unlimited,Rejected,3
+2026-05,Utah,4th District,Debt collection,Basic,Accepted,8
+2026-05,Utah,4th District,Debt collection,Firm,Accepted,8
+2026-05,Utah,4th District,Debt collection,Unlimited,Accepted,28
+2026-05,Utah,4th District,Eviction,Basic,Accepted,8
+2026-05,Utah,4th District,Eviction,Firm,Accepted,5
+2026-05,Utah,4th District,Eviction,Unlimited,Accepted,9
+2026-05,Utah,4th District,Family,Basic,Accepted,16
+2026-05,Utah,4th District,Family,Basic,Rejected,1
+2026-05,Utah,4th District,Family,Firm,Accepted,23
+2026-05,Utah,4th District,Family,Unlimited,Accepted,37
+2026-05,Utah,4th District,Family,Unlimited,Rejected,2
+2026-05,Utah,4th District,Probate,Basic,Accepted,8
+2026-05,Utah,4th District,Probate,Basic,Rejected,1
+2026-05,Utah,4th District,Probate,Firm,Accepted,2
+2026-05,Utah,4th District,Probate,Unlimited,Accepted,25
+2026-05,Utah,4th District,Probate,Unlimited,Rejected,2
+2026-05,Utah,5th District,Civil,Basic,Accepted,18
+2026-05,Utah,5th District,Civil,Basic,Rejected,1
+2026-05,Utah,5th District,Civil,Firm,Accepted,9
+2026-05,Utah,5th District,Civil,Unlimited,Accepted,21
+2026-05,Utah,5th District,Debt collection,Basic,Accepted,4
+2026-05,Utah,5th District,Debt collection,Firm,Accepted,3
+2026-05,Utah,5th District,Debt collection,Unlimited,Accepted,8
+2026-05,Utah,5th District,Debt collection,Unlimited,Rejected,1
+2026-05,Utah,5th District,Eviction,Basic,Accepted,1
+2026-05,Utah,5th District,Eviction,Firm,Accepted,2
+2026-05,Utah,5th District,Eviction,Unlimited,Accepted,8
+2026-05,Utah,5th District,Family,Basic,Accepted,14
+2026-05,Utah,5th District,Family,Firm,Accepted,4
+2026-05,Utah,5th District,Family,Unlimited,Accepted,24
+2026-05,Utah,5th District,Family,Unlimited,Rejected,1
+2026-05,Utah,5th District,Probate,Basic,Accepted,5
+2026-05,Utah,5th District,Probate,Basic,Rejected,1
+2026-05,Utah,5th District,Probate,Firm,Accepted,5
+2026-05,Utah,5th District,Probate,Firm,Rejected,2
+2026-05,Utah,5th District,Probate,Unlimited,Accepted,8
+2026-06,Utah,1st District,Civil,Basic,Accepted,4
+2026-06,Utah,1st District,Civil,Firm,Accepted,7
+2026-06,Utah,1st District,Civil,Unlimited,Accepted,11
+2026-06,Utah,1st District,Civil,Unlimited,Rejected,1
+2026-06,Utah,1st District,Debt collection,Basic,Accepted,1
+2026-06,Utah,1st District,Debt collection,Unlimited,Accepted,6
+2026-06,Utah,1st District,Eviction,Basic,Accepted,1
+2026-06,Utah,1st District,Eviction,Firm,Accepted,1
+2026-06,Utah,1st District,Eviction,Firm,Rejected,1
+2026-06,Utah,1st District,Family,Basic,Accepted,3
+2026-06,Utah,1st District,Family,Firm,Accepted,1
+2026-06,Utah,1st District,Family,Unlimited,Accepted,9
+2026-06,Utah,1st District,Probate,Basic,Accepted,2
+2026-06,Utah,1st District,Probate,Firm,Accepted,1
+2026-06,Utah,1st District,Probate,Firm,Rejected,1
+2026-06,Utah,1st District,Probate,Unlimited,Accepted,4
+2026-06,Utah,1st District,Probate,Unlimited,Rejected,2
+2026-06,Utah,2nd District,Civil,Basic,Accepted,17
+2026-06,Utah,2nd District,Civil,Firm,Accepted,19
+2026-06,Utah,2nd District,Civil,Firm,Rejected,1
+2026-06,Utah,2nd District,Civil,Unlimited,Accepted,42
+2026-06,Utah,2nd District,Debt collection,Basic,Accepted,3
+2026-06,Utah,2nd District,Debt collection,Firm,Accepted,4
+2026-06,Utah,2nd District,Debt collection,Unlimited,Accepted,17
+2026-06,Utah,2nd District,Eviction,Basic,Accepted,5
+2026-06,Utah,2nd District,Eviction,Firm,Accepted,2
+2026-06,Utah,2nd District,Eviction,Unlimited,Accepted,9
+2026-06,Utah,2nd District,Family,Basic,Accepted,13
+2026-06,Utah,2nd District,Family,Firm,Accepted,6
+2026-06,Utah,2nd District,Family,Unlimited,Accepted,35
+2026-06,Utah,2nd District,Family,Unlimited,Rejected,2
+2026-06,Utah,2nd District,Probate,Basic,Accepted,7
+2026-06,Utah,2nd District,Probate,Basic,Rejected,1
+2026-06,Utah,2nd District,Probate,Firm,Accepted,3
+2026-06,Utah,2nd District,Probate,Unlimited,Accepted,21
+2026-06,Utah,2nd District,Probate,Unlimited,Rejected,1
+2026-06,Utah,3rd District,Civil,Basic,Accepted,42
+2026-06,Utah,3rd District,Civil,Firm,Accepted,25
+2026-06,Utah,3rd District,Civil,Unlimited,Accepted,115
+2026-06,Utah,3rd District,Civil,Unlimited,Rejected,1
+2026-06,Utah,3rd District,Debt collection,Basic,Accepted,15
+2026-06,Utah,3rd District,Debt collection,Basic,Rejected,1
+2026-06,Utah,3rd District,Debt collection,Firm,Accepted,8
+2026-06,Utah,3rd District,Debt collection,Firm,Rejected,1
+2026-06,Utah,3rd District,Debt collection,Unlimited,Accepted,46
+2026-06,Utah,3rd District,Eviction,Basic,Accepted,9
+2026-06,Utah,3rd District,Eviction,Basic,Rejected,1
+2026-06,Utah,3rd District,Eviction,Firm,Accepted,7
+2026-06,Utah,3rd District,Eviction,Unlimited,Accepted,26
+2026-06,Utah,3rd District,Eviction,Unlimited,Rejected,2
+2026-06,Utah,3rd District,Family,Basic,Accepted,42
+2026-06,Utah,3rd District,Family,Firm,Accepted,23
+2026-06,Utah,3rd District,Family,Unlimited,Accepted,108
+2026-06,Utah,3rd District,Family,Unlimited,Rejected,2
+2026-06,Utah,3rd District,Probate,Basic,Accepted,13
+2026-06,Utah,3rd District,Probate,Basic,Rejected,1
+2026-06,Utah,3rd District,Probate,Firm,Accepted,9
+2026-06,Utah,3rd District,Probate,Firm,Rejected,1
+2026-06,Utah,3rd District,Probate,Unlimited,Accepted,35
+2026-06,Utah,3rd District,Probate,Unlimited,Rejected,2
+2026-06,Utah,4th District,Civil,Basic,Accepted,25
+2026-06,Utah,4th District,Civil,Firm,Accepted,25
+2026-06,Utah,4th District,Civil,Firm,Rejected,1
+2026-06,Utah,4th District,Civil,Unlimited,Accepted,72
+2026-06,Utah,4th District,Civil,Unlimited,Rejected,5
+2026-06,Utah,4th District,Debt collection,Basic,Accepted,9
+2026-06,Utah,4th District,Debt collection,Firm,Accepted,6
+2026-06,Utah,4th District,Debt collection,Firm,Rejected,1
+2026-06,Utah,4th District,Debt collection,Unlimited,Accepted,24
+2026-06,Utah,4th District,Eviction,Basic,Accepted,6
+2026-06,Utah,4th District,Eviction,Firm,Accepted,5
+2026-06,Utah,4th District,Eviction,Firm,Rejected,1
+2026-06,Utah,4th District,Eviction,Unlimited,Accepted,16
+2026-06,Utah,4th District,Family,Basic,Accepted,13
+2026-06,Utah,4th District,Family,Basic,Rejected,2
+2026-06,Utah,4th District,Family,Firm,Accepted,12
+2026-06,Utah,4th District,Family,Firm,Rejected,1
+2026-06,Utah,4th District,Family,Unlimited,Accepted,67
+2026-06,Utah,4th District,Family,Unlimited,Rejected,2
+2026-06,Utah,4th District,Probate,Basic,Accepted,15
+2026-06,Utah,4th District,Probate,Basic,Rejected,1
+2026-06,Utah,4th District,Probate,Firm,Accepted,12
+2026-06,Utah,4th District,Probate,Firm,Rejected,1
+2026-06,Utah,4th District,Probate,Unlimited,Accepted,25
+2026-06,Utah,4th District,Probate,Unlimited,Rejected,3
+2026-06,Utah,5th District,Civil,Basic,Accepted,7
+2026-06,Utah,5th District,Civil,Firm,Accepted,8
+2026-06,Utah,5th District,Civil,Unlimited,Accepted,19
+2026-06,Utah,5th District,Debt collection,Basic,Accepted,5
+2026-06,Utah,5th District,Debt collection,Firm,Accepted,2
+2026-06,Utah,5th District,Debt collection,Unlimited,Accepted,10
+2026-06,Utah,5th District,Debt collection,Unlimited,Rejected,1
+2026-06,Utah,5th District,Eviction,Basic,Accepted,1
+2026-06,Utah,5th District,Eviction,Firm,Accepted,3
+2026-06,Utah,5th District,Eviction,Unlimited,Accepted,4
+2026-06,Utah,5th District,Family,Basic,Accepted,7
+2026-06,Utah,5th District,Family,Firm,Accepted,3
+2026-06,Utah,5th District,Family,Unlimited,Accepted,17
+2026-06,Utah,5th District,Family,Unlimited,Rejected,1
+2026-06,Utah,5th District,Probate,Basic,Accepted,4
+2026-06,Utah,5th District,Probate,Firm,Accepted,7
+2026-06,Utah,5th District,Probate,Unlimited,Accepted,12
+2026-07,Utah,1st District,Civil,Basic,Accepted,5
+2026-07,Utah,1st District,Civil,Firm,Accepted,2
+2026-07,Utah,1st District,Civil,Unlimited,Accepted,11
+2026-07,Utah,1st District,Civil,Unlimited,Rejected,1
+2026-07,Utah,1st District,Debt collection,Basic,Accepted,1
+2026-07,Utah,1st District,Debt collection,Firm,Accepted,1
+2026-07,Utah,1st District,Debt collection,Firm,Rejected,1
+2026-07,Utah,1st District,Debt collection,Unlimited,Accepted,4
+2026-07,Utah,1st District,Eviction,Basic,Accepted,2
+2026-07,Utah,1st District,Eviction,Firm,Accepted,1
+2026-07,Utah,1st District,Eviction,Unlimited,Accepted,2
+2026-07,Utah,1st District,Family,Basic,Accepted,1
+2026-07,Utah,1st District,Family,Unlimited,Accepted,11
+2026-07,Utah,1st District,Family,Unlimited,Rejected,1
+2026-07,Utah,1st District,Probate,Basic,Accepted,2
+2026-07,Utah,1st District,Probate,Unlimited,Accepted,10
+2026-07,Utah,1st District,Probate,Unlimited,Rejected,2
+2026-07,Utah,2nd District,Civil,Basic,Accepted,15
+2026-07,Utah,2nd District,Civil,Firm,Accepted,17
+2026-07,Utah,2nd District,Civil,Unlimited,Accepted,40
+2026-07,Utah,2nd District,Debt collection,Basic,Accepted,5
+2026-07,Utah,2nd District,Debt collection,Firm,Accepted,5
+2026-07,Utah,2nd District,Debt collection,Unlimited,Accepted,11
+2026-07,Utah,2nd District,Eviction,Basic,Accepted,3
+2026-07,Utah,2nd District,Eviction,Firm,Accepted,3
+2026-07,Utah,2nd District,Eviction,Unlimited,Accepted,4
+2026-07,Utah,2nd District,Family,Basic,Accepted,16
+2026-07,Utah,2nd District,Family,Firm,Accepted,10
+2026-07,Utah,2nd District,Family,Unlimited,Accepted,39
+2026-07,Utah,2nd District,Family,Unlimited,Rejected,2
+2026-07,Utah,2nd District,Probate,Basic,Accepted,4
+2026-07,Utah,2nd District,Probate,Firm,Accepted,12
+2026-07,Utah,2nd District,Probate,Unlimited,Accepted,15
+2026-07,Utah,2nd District,Probate,Unlimited,Rejected,1
+2026-07,Utah,3rd District,Civil,Basic,Accepted,31
+2026-07,Utah,3rd District,Civil,Firm,Accepted,36
+2026-07,Utah,3rd District,Civil,Firm,Rejected,2
+2026-07,Utah,3rd District,Civil,Unlimited,Accepted,108
+2026-07,Utah,3rd District,Civil,Unlimited,Rejected,1
+2026-07,Utah,3rd District,Debt collection,Basic,Accepted,23
+2026-07,Utah,3rd District,Debt collection,Firm,Accepted,14
+2026-07,Utah,3rd District,Debt collection,Unlimited,Accepted,58
+2026-07,Utah,3rd District,Eviction,Basic,Accepted,13
+2026-07,Utah,3rd District,Eviction,Firm,Accepted,5
+2026-07,Utah,3rd District,Eviction,Unlimited,Accepted,23
+2026-07,Utah,3rd District,Family,Basic,Accepted,32
+2026-07,Utah,3rd District,Family,Basic,Rejected,2
+2026-07,Utah,3rd District,Family,Firm,Accepted,25
+2026-07,Utah,3rd District,Family,Firm,Rejected,1
+2026-07,Utah,3rd District,Family,Unlimited,Accepted,89
+2026-07,Utah,3rd District,Family,Unlimited,Rejected,1
+2026-07,Utah,3rd District,Probate,Basic,Accepted,20
+2026-07,Utah,3rd District,Probate,Firm,Accepted,21
+2026-07,Utah,3rd District,Probate,Firm,Rejected,1
+2026-07,Utah,3rd District,Probate,Unlimited,Accepted,53
+2026-07,Utah,3rd District,Probate,Unlimited,Rejected,3
+2026-07,Utah,4th District,Civil,Basic,Accepted,14
+2026-07,Utah,4th District,Civil,Firm,Accepted,21
+2026-07,Utah,4th District,Civil,Firm,Rejected,1
+2026-07,Utah,4th District,Civil,Unlimited,Accepted,78
+2026-07,Utah,4th District,Civil,Unlimited,Rejected,2
+2026-07,Utah,4th District,Debt collection,Basic,Accepted,10
+2026-07,Utah,4th District,Debt collection,Basic,Rejected,1
+2026-07,Utah,4th District,Debt collection,Firm,Accepted,4
+2026-07,Utah,4th District,Debt collection,Unlimited,Accepted,22
+2026-07,Utah,4th District,Debt collection,Unlimited,Rejected,2
+2026-07,Utah,4th District,Eviction,Basic,Accepted,3
+2026-07,Utah,4th District,Eviction,Basic,Rejected,1
+2026-07,Utah,4th District,Eviction,Firm,Accepted,1
+2026-07,Utah,4th District,Eviction,Unlimited,Accepted,12
+2026-07,Utah,4th District,Family,Basic,Accepted,19
+2026-07,Utah,4th District,Family,Basic,Rejected,1
+2026-07,Utah,4th District,Family,Firm,Accepted,14
+2026-07,Utah,4th District,Family,Unlimited,Accepted,53
+2026-07,Utah,4th District,Family,Unlimited,Rejected,2
+2026-07,Utah,4th District,Probate,Basic,Accepted,16
+2026-07,Utah,4th District,Probate,Basic,Rejected,1
+2026-07,Utah,4th District,Probate,Firm,Accepted,5
+2026-07,Utah,4th District,Probate,Firm,Rejected,1
+2026-07,Utah,4th District,Probate,Unlimited,Accepted,25
+2026-07,Utah,4th District,Probate,Unlimited,Rejected,3
+2026-07,Utah,5th District,Civil,Basic,Accepted,13
+2026-07,Utah,5th District,Civil,Basic,Rejected,2
+2026-07,Utah,5th District,Civil,Firm,Accepted,6
+2026-07,Utah,5th District,Civil,Unlimited,Accepted,18
+2026-07,Utah,5th District,Civil,Unlimited,Rejected,1
+2026-07,Utah,5th District,Debt collection,Basic,Accepted,2
+2026-07,Utah,5th District,Debt collection,Firm,Accepted,2
+2026-07,Utah,5th District,Debt collection,Unlimited,Accepted,7
+2026-07,Utah,5th District,Eviction,Basic,Accepted,1
+2026-07,Utah,5th District,Eviction,Unlimited,Accepted,5
+2026-07,Utah,5th District,Family,Basic,Accepted,3
+2026-07,Utah,5th District,Family,Firm,Accepted,2
+2026-07,Utah,5th District,Family,Unlimited,Accepted,11
+2026-07,Utah,5th District,Family,Unlimited,Rejected,1
+2026-07,Utah,5th District,Probate,Basic,Accepted,5
+2026-07,Utah,5th District,Probate,Firm,Accepted,3
+2026-07,Utah,5th District,Probate,Unlimited,Accepted,14
+2026-08,Utah,1st District,Civil,Basic,Accepted,3
+2026-08,Utah,1st District,Civil,Firm,Accepted,5
+2026-08,Utah,1st District,Civil,Unlimited,Accepted,19
+2026-08,Utah,1st District,Debt collection,Basic,Accepted,1
+2026-08,Utah,1st District,Debt collection,Firm,Accepted,1
+2026-08,Utah,1st District,Debt collection,Unlimited,Accepted,2
+2026-08,Utah,1st District,Eviction,Basic,Accepted,1
+2026-08,Utah,1st District,Eviction,Firm,Rejected,1
+2026-08,Utah,1st District,Eviction,Unlimited,Accepted,3
+2026-08,Utah,1st District,Family,Basic,Accepted,7
+2026-08,Utah,1st District,Family,Firm,Accepted,4
+2026-08,Utah,1st District,Family,Unlimited,Accepted,6
+2026-08,Utah,1st District,Probate,Basic,Accepted,3
+2026-08,Utah,1st District,Probate,Firm,Accepted,1
+2026-08,Utah,1st District,Probate,Unlimited,Accepted,5
+2026-08,Utah,2nd District,Civil,Basic,Accepted,21
+2026-08,Utah,2nd District,Civil,Firm,Accepted,12
+2026-08,Utah,2nd District,Civil,Unlimited,Accepted,43
+2026-08,Utah,2nd District,Civil,Unlimited,Rejected,1
+2026-08,Utah,2nd District,Debt collection,Basic,Accepted,2
+2026-08,Utah,2nd District,Debt collection,Firm,Accepted,6
+2026-08,Utah,2nd District,Debt collection,Unlimited,Accepted,14
+2026-08,Utah,2nd District,Debt collection,Unlimited,Rejected,1
+2026-08,Utah,2nd District,Eviction,Basic,Accepted,5
+2026-08,Utah,2nd District,Eviction,Firm,Accepted,1
+2026-08,Utah,2nd District,Eviction,Unlimited,Accepted,7
+2026-08,Utah,2nd District,Family,Basic,Accepted,9
+2026-08,Utah,2nd District,Family,Firm,Accepted,14
+2026-08,Utah,2nd District,Family,Unlimited,Accepted,22
+2026-08,Utah,2nd District,Family,Unlimited,Rejected,3
+2026-08,Utah,2nd District,Probate,Basic,Accepted,6
+2026-08,Utah,2nd District,Probate,Basic,Rejected,1
+2026-08,Utah,2nd District,Probate,Firm,Accepted,8
+2026-08,Utah,2nd District,Probate,Unlimited,Accepted,22
+2026-08,Utah,3rd District,Civil,Basic,Accepted,43
+2026-08,Utah,3rd District,Civil,Basic,Rejected,2
+2026-08,Utah,3rd District,Civil,Firm,Accepted,27
+2026-08,Utah,3rd District,Civil,Firm,Rejected,3
+2026-08,Utah,3rd District,Civil,Unlimited,Accepted,122
+2026-08,Utah,3rd District,Civil,Unlimited,Rejected,3
+2026-08,Utah,3rd District,Debt collection,Basic,Accepted,23
+2026-08,Utah,3rd District,Debt collection,Firm,Accepted,14
+2026-08,Utah,3rd District,Debt collection,Unlimited,Accepted,53
+2026-08,Utah,3rd District,Debt collection,Unlimited,Rejected,1
+2026-08,Utah,3rd District,Eviction,Basic,Accepted,10
+2026-08,Utah,3rd District,Eviction,Firm,Accepted,9
+2026-08,Utah,3rd District,Eviction,Unlimited,Accepted,19
+2026-08,Utah,3rd District,Eviction,Unlimited,Rejected,1
+2026-08,Utah,3rd District,Family,Basic,Accepted,39
+2026-08,Utah,3rd District,Family,Firm,Accepted,41
+2026-08,Utah,3rd District,Family,Unlimited,Accepted,97
+2026-08,Utah,3rd District,Family,Unlimited,Rejected,2
+2026-08,Utah,3rd District,Probate,Basic,Accepted,27
+2026-08,Utah,3rd District,Probate,Basic,Rejected,1
+2026-08,Utah,3rd District,Probate,Firm,Accepted,24
+2026-08,Utah,3rd District,Probate,Unlimited,Accepted,50
+2026-08,Utah,4th District,Civil,Basic,Accepted,26
+2026-08,Utah,4th District,Civil,Basic,Rejected,1
+2026-08,Utah,4th District,Civil,Firm,Accepted,16
+2026-08,Utah,4th District,Civil,Firm,Rejected,1
+2026-08,Utah,4th District,Civil,Unlimited,Accepted,51
+2026-08,Utah,4th District,Civil,Unlimited,Rejected,3
+2026-08,Utah,4th District,Debt collection,Basic,Accepted,8
+2026-08,Utah,4th District,Debt collection,Firm,Accepted,9
+2026-08,Utah,4th District,Debt collection,Unlimited,Accepted,22
+2026-08,Utah,4th District,Debt collection,Unlimited,Rejected,1
+2026-08,Utah,4th District,Eviction,Basic,Accepted,7
+2026-08,Utah,4th District,Eviction,Basic,Rejected,1
+2026-08,Utah,4th District,Eviction,Firm,Accepted,5
+2026-08,Utah,4th District,Eviction,Unlimited,Accepted,12
+2026-08,Utah,4th District,Family,Basic,Accepted,23
+2026-08,Utah,4th District,Family,Basic,Rejected,2
+2026-08,Utah,4th District,Family,Firm,Accepted,17
+2026-08,Utah,4th District,Family,Unlimited,Accepted,57
+2026-08,Utah,4th District,Family,Unlimited,Rejected,2
+2026-08,Utah,4th District,Probate,Basic,Accepted,12
+2026-08,Utah,4th District,Probate,Firm,Accepted,14
+2026-08,Utah,4th District,Probate,Unlimited,Accepted,34
+2026-08,Utah,4th District,Probate,Unlimited,Rejected,2
+2026-08,Utah,5th District,Civil,Basic,Accepted,9
+2026-08,Utah,5th District,Civil,Firm,Accepted,4
+2026-08,Utah,5th District,Civil,Unlimited,Accepted,22
+2026-08,Utah,5th District,Civil,Unlimited,Rejected,2
+2026-08,Utah,5th District,Debt collection,Basic,Accepted,5
+2026-08,Utah,5th District,Debt collection,Firm,Accepted,3
+2026-08,Utah,5th District,Debt collection,Unlimited,Accepted,9
+2026-08,Utah,5th District,Eviction,Basic,Accepted,4
+2026-08,Utah,5th District,Eviction,Firm,Accepted,1
+2026-08,Utah,5th District,Eviction,Unlimited,Accepted,3
+2026-08,Utah,5th District,Eviction,Unlimited,Rejected,1
+2026-08,Utah,5th District,Family,Basic,Accepted,5
+2026-08,Utah,5th District,Family,Firm,Accepted,6
+2026-08,Utah,5th District,Family,Unlimited,Accepted,21
+2026-08,Utah,5th District,Probate,Basic,Accepted,4
+2026-08,Utah,5th District,Probate,Firm,Accepted,3
+2026-08,Utah,5th District,Probate,Unlimited,Accepted,10
+2026-08,Utah,5th District,Probate,Unlimited,Rejected,1
+2026-09,California,Los Angeles,Civil,Firm,Accepted,2
+2026-09,California,Los Angeles,Civil,Unlimited,Accepted,6
+2026-09,California,Los Angeles,Debt collection,Firm,Accepted,3
+2026-09,California,Los Angeles,Debt collection,Unlimited,Accepted,1
+2026-09,California,Los Angeles,Eviction,Unlimited,Accepted,1
+2026-09,California,Los Angeles,Family,Firm,Accepted,1
+2026-09,California,Los Angeles,Family,Unlimited,Accepted,5
+2026-09,California,Los Angeles,Probate,Unlimited,Accepted,1
+2026-09,California,San Bernardino,Civil,Unlimited,Accepted,1
+2026-09,California,San Bernardino,Civil,Unlimited,Rejected,1
+2026-09,California,San Bernardino,Family,Unlimited,Accepted,1
+2026-09,California,San Diego,Civil,Unlimited,Accepted,2
+2026-09,California,San Diego,Debt collection,Firm,Rejected,1
+2026-09,California,Santa Clara,Civil,Unlimited,Accepted,1
+2026-09,California,Santa Clara,Debt collection,Unlimited,Accepted,1
+2026-09,California,Santa Clara,Eviction,Unlimited,Accepted,2
+2026-09,Utah,1st District,Civil,Basic,Accepted,4
+2026-09,Utah,1st District,Civil,Firm,Accepted,3
+2026-09,Utah,1st District,Civil,Unlimited,Accepted,19
+2026-09,Utah,1st District,Civil,Unlimited,Rejected,1
+2026-09,Utah,1st District,Debt collection,Firm,Accepted,1
+2026-09,Utah,1st District,Debt collection,Unlimited,Accepted,3
+2026-09,Utah,1st District,Eviction,Basic,Accepted,1
+2026-09,Utah,1st District,Eviction,Firm,Accepted,1
+2026-09,Utah,1st District,Eviction,Unlimited,Accepted,3
+2026-09,Utah,1st District,Eviction,Unlimited,Rejected,1
+2026-09,Utah,1st District,Family,Basic,Accepted,2
+2026-09,Utah,1st District,Family,Basic,Rejected,1
+2026-09,Utah,1st District,Family,Firm,Accepted,4
+2026-09,Utah,1st District,Family,Unlimited,Accepted,16
+2026-09,Utah,1st District,Probate,Basic,Accepted,2
+2026-09,Utah,1st District,Probate,Firm,Accepted,2
+2026-09,Utah,1st District,Probate,Unlimited,Accepted,5
+2026-09,Utah,2nd District,Civil,Basic,Accepted,12
+2026-09,Utah,2nd District,Civil,Firm,Accepted,6
+2026-09,Utah,2nd District,Civil,Firm,Rejected,1
+2026-09,Utah,2nd District,Civil,Unlimited,Accepted,49
+2026-09,Utah,2nd District,Civil,Unlimited,Rejected,2
+2026-09,Utah,2nd District,Debt collection,Basic,Accepted,6
+2026-09,Utah,2nd District,Debt collection,Firm,Accepted,4
+2026-09,Utah,2nd District,Debt collection,Unlimited,Accepted,13
+2026-09,Utah,2nd District,Eviction,Basic,Accepted,5
+2026-09,Utah,2nd District,Eviction,Basic,Rejected,1
+2026-09,Utah,2nd District,Eviction,Firm,Accepted,4
+2026-09,Utah,2nd District,Eviction,Unlimited,Accepted,8
+2026-09,Utah,2nd District,Eviction,Unlimited,Rejected,2
+2026-09,Utah,2nd District,Family,Basic,Accepted,15
+2026-09,Utah,2nd District,Family,Firm,Accepted,7
+2026-09,Utah,2nd District,Family,Unlimited,Accepted,39
+2026-09,Utah,2nd District,Family,Unlimited,Rejected,3
+2026-09,Utah,2nd District,Probate,Basic,Accepted,8
+2026-09,Utah,2nd District,Probate,Basic,Rejected,1
+2026-09,Utah,2nd District,Probate,Firm,Accepted,8
+2026-09,Utah,2nd District,Probate,Unlimited,Accepted,27
+2026-09,Utah,3rd District,Civil,Basic,Accepted,39
+2026-09,Utah,3rd District,Civil,Basic,Rejected,1
+2026-09,Utah,3rd District,Civil,Firm,Accepted,36
+2026-09,Utah,3rd District,Civil,Unlimited,Accepted,124
+2026-09,Utah,3rd District,Civil,Unlimited,Rejected,1
+2026-09,Utah,3rd District,Debt collection,Basic,Accepted,18
+2026-09,Utah,3rd District,Debt collection,Firm,Accepted,10
+2026-09,Utah,3rd District,Debt collection,Unlimited,Accepted,42
+2026-09,Utah,3rd District,Debt collection,Unlimited,Rejected,1
+2026-09,Utah,3rd District,Eviction,Basic,Accepted,9
+2026-09,Utah,3rd District,Eviction,Firm,Accepted,5
+2026-09,Utah,3rd District,Eviction,Unlimited,Accepted,24
+2026-09,Utah,3rd District,Eviction,Unlimited,Rejected,1
+2026-09,Utah,3rd District,Family,Basic,Accepted,31
+2026-09,Utah,3rd District,Family,Firm,Accepted,34
+2026-09,Utah,3rd District,Family,Firm,Rejected,1
+2026-09,Utah,3rd District,Family,Unlimited,Accepted,109
+2026-09,Utah,3rd District,Family,Unlimited,Rejected,3
+2026-09,Utah,3rd District,Probate,Basic,Accepted,18
+2026-09,Utah,3rd District,Probate,Firm,Accepted,16
+2026-09,Utah,3rd District,Probate,Unlimited,Accepted,49
+2026-09,Utah,3rd District,Probate,Unlimited,Rejected,4
+2026-09,Utah,4th District,Civil,Basic,Accepted,26
+2026-09,Utah,4th District,Civil,Basic,Rejected,1
+2026-09,Utah,4th District,Civil,Firm,Accepted,12
+2026-09,Utah,4th District,Civil,Firm,Rejected,1
+2026-09,Utah,4th District,Civil,Unlimited,Accepted,64
+2026-09,Utah,4th District,Civil,Unlimited,Rejected,7
+2026-09,Utah,4th District,Debt collection,Basic,Accepted,10
+2026-09,Utah,4th District,Debt collection,Basic,Rejected,1
+2026-09,Utah,4th District,Debt collection,Firm,Accepted,10
+2026-09,Utah,4th District,Debt collection,Unlimited,Accepted,29
+2026-09,Utah,4th District,Eviction,Basic,Accepted,8
+2026-09,Utah,4th District,Eviction,Firm,Accepted,3
+2026-09,Utah,4th District,Eviction,Unlimited,Accepted,12
+2026-09,Utah,4th District,Eviction,Unlimited,Rejected,1
+2026-09,Utah,4th District,Family,Basic,Accepted,16
+2026-09,Utah,4th District,Family,Firm,Accepted,22
+2026-09,Utah,4th District,Family,Unlimited,Accepted,59
+2026-09,Utah,4th District,Probate,Basic,Accepted,12
+2026-09,Utah,4th District,Probate,Firm,Accepted,13
+2026-09,Utah,4th District,Probate,Unlimited,Accepted,27
+2026-09,Utah,4th District,Probate,Unlimited,Rejected,2
+2026-09,Utah,5th District,Civil,Basic,Accepted,9
+2026-09,Utah,5th District,Civil,Firm,Accepted,7
+2026-09,Utah,5th District,Civil,Unlimited,Accepted,23
+2026-09,Utah,5th District,Debt collection,Basic,Accepted,4
+2026-09,Utah,5th District,Debt collection,Firm,Accepted,2
+2026-09,Utah,5th District,Debt collection,Unlimited,Accepted,12
+2026-09,Utah,5th District,Eviction,Firm,Accepted,3
+2026-09,Utah,5th District,Eviction,Unlimited,Accepted,4
+2026-09,Utah,5th District,Family,Basic,Accepted,7
+2026-09,Utah,5th District,Family,Firm,Accepted,14
+2026-09,Utah,5th District,Family,Unlimited,Accepted,30
+2026-09,Utah,5th District,Probate,Basic,Accepted,4
+2026-09,Utah,5th District,Probate,Firm,Accepted,6
+2026-09,Utah,5th District,Probate,Unlimited,Accepted,12
+2026-09,Utah,5th District,Probate,Unlimited,Rejected,1
+2026-10,California,Los Angeles,Civil,Firm,Accepted,3
+2026-10,California,Los Angeles,Civil,Unlimited,Accepted,11
+2026-10,California,Los Angeles,Civil,Unlimited,Rejected,1
+2026-10,California,Los Angeles,Debt collection,Firm,Accepted,1
+2026-10,California,Los Angeles,Debt collection,Unlimited,Accepted,3
+2026-10,California,Los Angeles,Debt collection,Unlimited,Rejected,1
+2026-10,California,Los Angeles,Eviction,Unlimited,Accepted,1
+2026-10,California,Los Angeles,Family,Firm,Accepted,2
+2026-10,California,Los Angeles,Family,Unlimited,Accepted,11
+2026-10,California,Los Angeles,Probate,Unlimited,Accepted,6
+2026-10,California,Los Angeles,Probate,Unlimited,Rejected,1
+2026-10,California,San Bernardino,Civil,Unlimited,Accepted,2
+2026-10,California,San Bernardino,Debt collection,Unlimited,Accepted,1
+2026-10,California,San Bernardino,Probate,Firm,Accepted,1
+2026-10,California,San Bernardino,Probate,Unlimited,Accepted,1
+2026-10,California,San Diego,Civil,Firm,Accepted,1
+2026-10,California,San Diego,Civil,Unlimited,Accepted,7
+2026-10,California,San Diego,Debt collection,Firm,Accepted,1
+2026-10,California,San Diego,Debt collection,Unlimited,Accepted,2
+2026-10,California,San Diego,Eviction,Firm,Accepted,1
+2026-10,California,San Diego,Eviction,Unlimited,Accepted,1
+2026-10,California,San Diego,Family,Firm,Accepted,3
+2026-10,California,San Diego,Probate,Firm,Accepted,2
+2026-10,California,San Diego,Probate,Unlimited,Accepted,5
+2026-10,California,Santa Clara,Civil,Unlimited,Accepted,4
+2026-10,California,Santa Clara,Civil,Unlimited,Rejected,1
+2026-10,California,Santa Clara,Debt collection,Unlimited,Accepted,1
+2026-10,California,Santa Clara,Family,Firm,Accepted,2
+2026-10,California,Santa Clara,Family,Unlimited,Accepted,2
+2026-10,California,Santa Clara,Probate,Unlimited,Accepted,1
+2026-10,Utah,1st District,Civil,Basic,Accepted,7
+2026-10,Utah,1st District,Civil,Firm,Accepted,6
+2026-10,Utah,1st District,Civil,Unlimited,Accepted,12
+2026-10,Utah,1st District,Civil,Unlimited,Rejected,1
+2026-10,Utah,1st District,Debt collection,Basic,Accepted,4
+2026-10,Utah,1st District,Debt collection,Basic,Rejected,1
+2026-10,Utah,1st District,Debt collection,Firm,Accepted,2
+2026-10,Utah,1st District,Debt collection,Firm,Rejected,1
+2026-10,Utah,1st District,Debt collection,Unlimited,Accepted,6
+2026-10,Utah,1st District,Eviction,Basic,Accepted,1
+2026-10,Utah,1st District,Eviction,Unlimited,Accepted,4
+2026-10,Utah,1st District,Family,Basic,Accepted,6
+2026-10,Utah,1st District,Family,Firm,Accepted,3
+2026-10,Utah,1st District,Family,Unlimited,Accepted,8
+2026-10,Utah,1st District,Family,Unlimited,Rejected,1
+2026-10,Utah,1st District,Probate,Basic,Accepted,2
+2026-10,Utah,1st District,Probate,Unlimited,Accepted,5
+2026-10,Utah,2nd District,Civil,Basic,Accepted,19
+2026-10,Utah,2nd District,Civil,Firm,Accepted,20
+2026-10,Utah,2nd District,Civil,Unlimited,Accepted,44
+2026-10,Utah,2nd District,Civil,Unlimited,Rejected,1
+2026-10,Utah,2nd District,Debt collection,Basic,Accepted,9
+2026-10,Utah,2nd District,Debt collection,Firm,Accepted,8
+2026-10,Utah,2nd District,Debt collection,Unlimited,Accepted,15
+2026-10,Utah,2nd District,Eviction,Basic,Accepted,2
+2026-10,Utah,2nd District,Eviction,Firm,Accepted,6
+2026-10,Utah,2nd District,Eviction,Unlimited,Accepted,12
+2026-10,Utah,2nd District,Family,Basic,Accepted,12
+2026-10,Utah,2nd District,Family,Firm,Accepted,15
+2026-10,Utah,2nd District,Family,Firm,Rejected,1
+2026-10,Utah,2nd District,Family,Unlimited,Accepted,31
+2026-10,Utah,2nd District,Family,Unlimited,Rejected,1
+2026-10,Utah,2nd District,Probate,Basic,Accepted,6
+2026-10,Utah,2nd District,Probate,Basic,Rejected,1
+2026-10,Utah,2nd District,Probate,Firm,Accepted,13
+2026-10,Utah,2nd District,Probate,Unlimited,Accepted,19
+2026-10,Utah,2nd District,Probate,Unlimited,Rejected,1
+2026-10,Utah,3rd District,Civil,Basic,Accepted,48
+2026-10,Utah,3rd District,Civil,Firm,Accepted,37
+2026-10,Utah,3rd District,Civil,Firm,Rejected,1
+2026-10,Utah,3rd District,Civil,Unlimited,Accepted,132
+2026-10,Utah,3rd District,Civil,Unlimited,Rejected,6
+2026-10,Utah,3rd District,Debt collection,Basic,Accepted,22
+2026-10,Utah,3rd District,Debt collection,Basic,Rejected,1
+2026-10,Utah,3rd District,Debt collection,Firm,Accepted,17
+2026-10,Utah,3rd District,Debt collection,Unlimited,Accepted,45
+2026-10,Utah,3rd District,Debt collection,Unlimited,Rejected,2
+2026-10,Utah,3rd District,Eviction,Basic,Accepted,10
+2026-10,Utah,3rd District,Eviction,Firm,Accepted,8
+2026-10,Utah,3rd District,Eviction,Unlimited,Accepted,32
+2026-10,Utah,3rd District,Eviction,Unlimited,Rejected,1
+2026-10,Utah,3rd District,Family,Basic,Accepted,28
+2026-10,Utah,3rd District,Family,Firm,Accepted,36
+2026-10,Utah,3rd District,Family,Firm,Rejected,2
+2026-10,Utah,3rd District,Family,Unlimited,Accepted,103
+2026-10,Utah,3rd District,Family,Unlimited,Rejected,2
+2026-10,Utah,3rd District,Probate,Basic,Accepted,26
+2026-10,Utah,3rd District,Probate,Basic,Rejected,1
+2026-10,Utah,3rd District,Probate,Firm,Accepted,19
+2026-10,Utah,3rd District,Probate,Firm,Rejected,2
+2026-10,Utah,3rd District,Probate,Unlimited,Accepted,63
+2026-10,Utah,3rd District,Probate,Unlimited,Rejected,2
+2026-10,Utah,4th District,Civil,Basic,Accepted,26
+2026-10,Utah,4th District,Civil,Firm,Accepted,15
+2026-10,Utah,4th District,Civil,Unlimited,Accepted,53
+2026-10,Utah,4th District,Civil,Unlimited,Rejected,1
+2026-10,Utah,4th District,Debt collection,Basic,Accepted,14
+2026-10,Utah,4th District,Debt collection,Basic,Rejected,1
+2026-10,Utah,4th District,Debt collection,Firm,Accepted,9
+2026-10,Utah,4th District,Debt collection,Unlimited,Accepted,30
+2026-10,Utah,4th District,Debt collection,Unlimited,Rejected,1
+2026-10,Utah,4th District,Eviction,Basic,Accepted,8
+2026-10,Utah,4th District,Eviction,Firm,Accepted,7
+2026-10,Utah,4th District,Eviction,Unlimited,Accepted,25
+2026-10,Utah,4th District,Family,Basic,Accepted,21
+2026-10,Utah,4th District,Family,Firm,Accepted,25
+2026-10,Utah,4th District,Family,Firm,Rejected,1
+2026-10,Utah,4th District,Family,Unlimited,Accepted,64
+2026-10,Utah,4th District,Family,Unlimited,Rejected,1
+2026-10,Utah,4th District,Probate,Basic,Accepted,11
+2026-10,Utah,4th District,Probate,Basic,Rejected,1
+2026-10,Utah,4th District,Probate,Firm,Accepted,12
+2026-10,Utah,4th District,Probate,Unlimited,Accepted,26
+2026-10,Utah,4th District,Probate,Unlimited,Rejected,1
+2026-10,Utah,5th District,Civil,Basic,Accepted,6
+2026-10,Utah,5th District,Civil,Firm,Accepted,8
+2026-10,Utah,5th District,Civil,Unlimited,Accepted,29
+2026-10,Utah,5th District,Civil,Unlimited,Rejected,2
+2026-10,Utah,5th District,Debt collection,Basic,Accepted,4
+2026-10,Utah,5th District,Debt collection,Firm,Accepted,2
+2026-10,Utah,5th District,Debt collection,Unlimited,Accepted,13
+2026-10,Utah,5th District,Eviction,Basic,Accepted,3
+2026-10,Utah,5th District,Eviction,Firm,Accepted,4
+2026-10,Utah,5th District,Eviction,Unlimited,Accepted,8
+2026-10,Utah,5th District,Family,Basic,Accepted,7
+2026-10,Utah,5th District,Family,Basic,Rejected,1
+2026-10,Utah,5th District,Family,Firm,Accepted,7
+2026-10,Utah,5th District,Family,Unlimited,Accepted,23
+2026-10,Utah,5th District,Family,Unlimited,Rejected,1
+2026-10,Utah,5th District,Probate,Basic,Accepted,8
+2026-10,Utah,5th District,Probate,Firm,Accepted,5
+2026-10,Utah,5th District,Probate,Unlimited,Accepted,13
+2026-10,Utah,5th District,Probate,Unlimited,Rejected,1
+2026-11,California,Los Angeles,Civil,Firm,Accepted,4
+2026-11,California,Los Angeles,Civil,Firm,Pending,1
+2026-11,California,Los Angeles,Civil,Firm,Rejected,1
+2026-11,California,Los Angeles,Civil,Unlimited,Accepted,15
+2026-11,California,Los Angeles,Debt collection,Unlimited,Accepted,5
+2026-11,California,Los Angeles,Debt collection,Unlimited,Rejected,1
+2026-11,California,Los Angeles,Eviction,Firm,Accepted,1
+2026-11,California,Los Angeles,Eviction,Unlimited,Accepted,5
+2026-11,California,Los Angeles,Family,Firm,Accepted,4
+2026-11,California,Los Angeles,Family,Unlimited,Accepted,14
+2026-11,California,Los Angeles,Family,Unlimited,Pending,1
+2026-11,California,Los Angeles,Probate,Firm,Accepted,4
+2026-11,California,Los Angeles,Probate,Unlimited,Accepted,7
+2026-11,California,San Bernardino,Civil,Unlimited,Accepted,3
+2026-11,California,San Bernardino,Debt collection,Firm,Accepted,2
+2026-11,California,San Bernardino,Debt collection,Unlimited,Accepted,2
+2026-11,California,San Bernardino,Eviction,Unlimited,Accepted,1
+2026-11,California,San Bernardino,Family,Unlimited,Accepted,1
+2026-11,California,San Bernardino,Family,Unlimited,Rejected,1
+2026-11,California,San Bernardino,Probate,Unlimited,Accepted,3
+2026-11,California,San Diego,Civil,Firm,Accepted,4
+2026-11,California,San Diego,Civil,Firm,Pending,1
+2026-11,California,San Diego,Civil,Unlimited,Accepted,9
+2026-11,California,San Diego,Debt collection,Firm,Accepted,1
+2026-11,California,San Diego,Debt collection,Unlimited,Accepted,3
+2026-11,California,San Diego,Eviction,Firm,Accepted,1
+2026-11,California,San Diego,Eviction,Unlimited,Accepted,2
+2026-11,California,San Diego,Family,Unlimited,Accepted,4
+2026-11,California,San Diego,Family,Unlimited,Pending,1
+2026-11,California,San Diego,Probate,Firm,Accepted,3
+2026-11,California,San Diego,Probate,Unlimited,Accepted,7
+2026-11,California,San Diego,Probate,Unlimited,Rejected,1
+2026-11,California,Santa Clara,Civil,Firm,Accepted,3
+2026-11,California,Santa Clara,Civil,Unlimited,Accepted,7
+2026-11,California,Santa Clara,Debt collection,Unlimited,Accepted,2
+2026-11,California,Santa Clara,Eviction,Firm,Accepted,1
+2026-11,California,Santa Clara,Eviction,Unlimited,Accepted,3
+2026-11,California,Santa Clara,Family,Unlimited,Accepted,5
+2026-11,California,Santa Clara,Family,Unlimited,Rejected,1
+2026-11,California,Santa Clara,Probate,Firm,Accepted,2
+2026-11,California,Santa Clara,Probate,Unlimited,Accepted,3
+2026-11,Utah,1st District,Civil,Basic,Accepted,5
+2026-11,Utah,1st District,Civil,Basic,Rejected,1
+2026-11,Utah,1st District,Civil,Firm,Accepted,3
+2026-11,Utah,1st District,Civil,Unlimited,Accepted,9
+2026-11,Utah,1st District,Debt collection,Basic,Accepted,3
+2026-11,Utah,1st District,Debt collection,Unlimited,Accepted,7
+2026-11,Utah,1st District,Debt collection,Unlimited,Rejected,1
+2026-11,Utah,1st District,Eviction,Basic,Accepted,2
+2026-11,Utah,1st District,Eviction,Firm,Accepted,4
+2026-11,Utah,1st District,Eviction,Unlimited,Accepted,1
+2026-11,Utah,1st District,Eviction,Unlimited,Pending,1
+2026-11,Utah,1st District,Eviction,Unlimited,Rejected,1
+2026-11,Utah,1st District,Family,Basic,Accepted,7
+2026-11,Utah,1st District,Family,Firm,Accepted,5
+2026-11,Utah,1st District,Family,Unlimited,Accepted,9
+2026-11,Utah,1st District,Probate,Basic,Accepted,5
+2026-11,Utah,1st District,Probate,Basic,Pending,1
+2026-11,Utah,1st District,Probate,Firm,Accepted,1
+2026-11,Utah,1st District,Probate,Unlimited,Accepted,4
+2026-11,Utah,2nd District,Civil,Basic,Accepted,15
+2026-11,Utah,2nd District,Civil,Firm,Accepted,11
+2026-11,Utah,2nd District,Civil,Unlimited,Accepted,40
+2026-11,Utah,2nd District,Civil,Unlimited,Pending,1
+2026-11,Utah,2nd District,Debt collection,Basic,Accepted,5
+2026-11,Utah,2nd District,Debt collection,Firm,Accepted,8
+2026-11,Utah,2nd District,Debt collection,Unlimited,Accepted,16
+2026-11,Utah,2nd District,Debt collection,Unlimited,Rejected,1
+2026-11,Utah,2nd District,Eviction,Basic,Accepted,3
+2026-11,Utah,2nd District,Eviction,Firm,Accepted,2
+2026-11,Utah,2nd District,Eviction,Firm,Pending,1
+2026-11,Utah,2nd District,Eviction,Unlimited,Accepted,4
+2026-11,Utah,2nd District,Eviction,Unlimited,Rejected,1
+2026-11,Utah,2nd District,Family,Basic,Accepted,7
+2026-11,Utah,2nd District,Family,Firm,Accepted,5
+2026-11,Utah,2nd District,Family,Firm,Pending,1
+2026-11,Utah,2nd District,Family,Unlimited,Accepted,38
+2026-11,Utah,2nd District,Probate,Basic,Accepted,6
+2026-11,Utah,2nd District,Probate,Firm,Accepted,6
+2026-11,Utah,2nd District,Probate,Firm,Rejected,1
+2026-11,Utah,2nd District,Probate,Unlimited,Accepted,13
+2026-11,Utah,3rd District,Civil,Basic,Accepted,35
+2026-11,Utah,3rd District,Civil,Basic,Pending,1
+2026-11,Utah,3rd District,Civil,Basic,Rejected,1
+2026-11,Utah,3rd District,Civil,Firm,Accepted,34
+2026-11,Utah,3rd District,Civil,Firm,Pending,2
+2026-11,Utah,3rd District,Civil,Unlimited,Accepted,105
+2026-11,Utah,3rd District,Civil,Unlimited,Pending,3
+2026-11,Utah,3rd District,Civil,Unlimited,Rejected,7
+2026-11,Utah,3rd District,Debt collection,Basic,Accepted,13
+2026-11,Utah,3rd District,Debt collection,Basic,Pending,1
+2026-11,Utah,3rd District,Debt collection,Basic,Rejected,1
+2026-11,Utah,3rd District,Debt collection,Firm,Accepted,11
+2026-11,Utah,3rd District,Debt collection,Unlimited,Accepted,53
+2026-11,Utah,3rd District,Debt collection,Unlimited,Pending,2
+2026-11,Utah,3rd District,Debt collection,Unlimited,Rejected,1
+2026-11,Utah,3rd District,Eviction,Basic,Accepted,10
+2026-11,Utah,3rd District,Eviction,Basic,Pending,1
+2026-11,Utah,3rd District,Eviction,Firm,Accepted,8
+2026-11,Utah,3rd District,Eviction,Unlimited,Accepted,29
+2026-11,Utah,3rd District,Family,Basic,Accepted,33
+2026-11,Utah,3rd District,Family,Basic,Pending,1
+2026-11,Utah,3rd District,Family,Basic,Rejected,1
+2026-11,Utah,3rd District,Family,Firm,Accepted,21
+2026-11,Utah,3rd District,Family,Firm,Pending,1
+2026-11,Utah,3rd District,Family,Unlimited,Accepted,99
+2026-11,Utah,3rd District,Family,Unlimited,Pending,2
+2026-11,Utah,3rd District,Family,Unlimited,Rejected,3
+2026-11,Utah,3rd District,Probate,Basic,Accepted,24
+2026-11,Utah,3rd District,Probate,Basic,Rejected,1
+2026-11,Utah,3rd District,Probate,Firm,Accepted,12
+2026-11,Utah,3rd District,Probate,Firm,Pending,1
+2026-11,Utah,3rd District,Probate,Unlimited,Accepted,55
+2026-11,Utah,3rd District,Probate,Unlimited,Rejected,1
+2026-11,Utah,4th District,Civil,Basic,Accepted,31
+2026-11,Utah,4th District,Civil,Firm,Accepted,20
+2026-11,Utah,4th District,Civil,Unlimited,Accepted,55
+2026-11,Utah,4th District,Civil,Unlimited,Pending,3
+2026-11,Utah,4th District,Civil,Unlimited,Rejected,2
+2026-11,Utah,4th District,Debt collection,Basic,Accepted,11
+2026-11,Utah,4th District,Debt collection,Basic,Pending,2
+2026-11,Utah,4th District,Debt collection,Firm,Accepted,7
+2026-11,Utah,4th District,Debt collection,Unlimited,Accepted,33
+2026-11,Utah,4th District,Debt collection,Unlimited,Pending,1
+2026-11,Utah,4th District,Debt collection,Unlimited,Rejected,2
+2026-11,Utah,4th District,Eviction,Basic,Accepted,5
+2026-11,Utah,4th District,Eviction,Firm,Accepted,2
+2026-11,Utah,4th District,Eviction,Firm,Pending,1
+2026-11,Utah,4th District,Eviction,Unlimited,Accepted,15
+2026-11,Utah,4th District,Eviction,Unlimited,Rejected,1
+2026-11,Utah,4th District,Family,Basic,Accepted,30
+2026-11,Utah,4th District,Family,Basic,Pending,1
+2026-11,Utah,4th District,Family,Firm,Accepted,12
+2026-11,Utah,4th District,Family,Firm,Pending,1
+2026-11,Utah,4th District,Family,Unlimited,Accepted,45
+2026-11,Utah,4th District,Family,Unlimited,Rejected,1
+2026-11,Utah,4th District,Probate,Basic,Accepted,9
+2026-11,Utah,4th District,Probate,Basic,Pending,1
+2026-11,Utah,4th District,Probate,Firm,Accepted,7
+2026-11,Utah,4th District,Probate,Firm,Pending,2
+2026-11,Utah,4th District,Probate,Unlimited,Accepted,31
+2026-11,Utah,4th District,Probate,Unlimited,Pending,1
+2026-11,Utah,5th District,Civil,Basic,Accepted,5
+2026-11,Utah,5th District,Civil,Firm,Accepted,12
+2026-11,Utah,5th District,Civil,Unlimited,Accepted,28
+2026-11,Utah,5th District,Civil,Unlimited,Pending,2
+2026-11,Utah,5th District,Debt collection,Basic,Accepted,4
+2026-11,Utah,5th District,Debt collection,Basic,Rejected,1
+2026-11,Utah,5th District,Debt collection,Firm,Accepted,3
+2026-11,Utah,5th District,Debt collection,Unlimited,Accepted,9
+2026-11,Utah,5th District,Debt collection,Unlimited,Rejected,2
+2026-11,Utah,5th District,Eviction,Basic,Accepted,2
+2026-11,Utah,5th District,Eviction,Firm,Accepted,1
+2026-11,Utah,5th District,Eviction,Unlimited,Accepted,6
+2026-11,Utah,5th District,Eviction,Unlimited,Rejected,1
+2026-11,Utah,5th District,Family,Basic,Accepted,6
+2026-11,Utah,5th District,Family,Firm,Accepted,5
+2026-11,Utah,5th District,Family,Firm,Pending,1
+2026-11,Utah,5th District,Family,Unlimited,Accepted,14
+2026-11,Utah,5th District,Family,Unlimited,Pending,2
+2026-11,Utah,5th District,Probate,Basic,Accepted,3
+2026-11,Utah,5th District,Probate,Basic,Rejected,1
+2026-11,Utah,5th District,Probate,Firm,Accepted,3
+2026-11,Utah,5th District,Probate,Unlimited,Accepted,9
