@@ -17,7 +17,7 @@ const DATASETS: { value: keyof Dataset; label: string }[] = [
   { value: "california", label: "California early access by county" },
 ];
 const PAGE_SIZE = 100;
-const DATA_BASE = process.env.NEXT_PUBLIC_DATA_BASE ?? "/data";
+const DATA_BASE = `${process.env.NEXT_PUBLIC_BASE_PATH ?? ""}/data`;
 
 const buttonClass =
   "h-10 cursor-pointer rounded-control border border-border-strong bg-surface px-4 text-sm font-semibold hover:bg-sunken disabled:cursor-default disabled:opacity-50";
